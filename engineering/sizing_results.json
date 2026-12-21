@@ -1,0 +1,54 @@
+{
+ "mass_total": 4.372297418609263,
+ "I_bus_worst": 50.103334898505416,
+ "I_bus_realistic": 27.858308228960997,
+ "P_idle": 21.846610172442134,
+ "P_cruise": 26.769160327351766,
+ "P_crouch": 23.882928035881825,
+ "E_usable_Wh": 54.0,
+ "runtime_idle_min": 148.30676129732097,
+ "runtime_cruise_min": 121.03480125558829,
+ "I_leg_side_peak": 15.134751257543194,
+ "p_logic": 8.1,
+ "I_logic_24": 0.5,
+ "I_5v": 1.6199999999999999,
+ "tau_static": {
+  "stand": {
+   "left_hip_roll_joint": -0.36152057865900444,
+   "left_hip_pitch_joint": -0.3990381312165981,
+   "left_knee_joint": -1.1078436462024825,
+   "left_wheel_joint": 0.0,
+   "right_hip_roll_joint": 0.3615205786590045,
+   "right_hip_pitch_joint": -0.3990381312165981,
+   "right_knee_joint": -1.1078436462024825,
+   "right_wheel_joint": 0.0
+  },
+  "crouch": {
+   "left_hip_roll_joint": -0.3621065257155868,
+   "left_hip_pitch_joint": -0.3974443867329279,
+   "left_knee_joint": -1.6546234825395003,
+   "left_wheel_joint": 0.0,
+   "right_hip_roll_joint": 0.3621065257155869,
+   "right_hip_pitch_joint": -0.3974443867329279,
+   "right_knee_joint": -1.6546234825395003,
+   "right_wheel_joint": 0.0
+  }
+ },
+ "peak_req": {
+  "left_hip_roll_joint": 3.362044848321547,
+  "left_hip_pitch_joint": 1.1971143936497943,
+  "left_knee_joint": 3.3235309386074476
+ },
+ "rms_req": {
+  "left_hip_roll_joint": 0.4439361462477966,
+  "left_hip_pitch_joint": 0.48899205629740766,
+  "left_knee_joint": 1.6396470082606758
+ },
+ "wheel": {
+  "tau_cont": 0.07667954696426073,
+  "tau_peak": 0.37709936765229507,
+  "w_max": 34.285714285714285,
+  "I_cont": 0.21214674660112137,
+  "I_peak": 1.0433082505046831
+ }
+}

@@ -1,0 +1,998 @@
+[
+ {
+  "name": "chassis_side_plate_left",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/chassis_side_plate_left.stl",
+  "color": [
+   0.7,
+   0.72,
+   0.75
+  ],
+  "material": "Al6061-T6",
+  "category": "structure"
+ },
+ {
+  "name": "chassis_side_plate_right",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/chassis_side_plate_right.stl",
+  "color": [
+   0.7,
+   0.72,
+   0.75
+  ],
+  "material": "Al6061-T6",
+  "category": "structure"
+ },
+ {
+  "name": "chassis_floor_plate",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/chassis_floor_plate.stl",
+  "color": [
+   0.7,
+   0.72,
+   0.75
+  ],
+  "material": "Al6061-T6",
+  "category": "structure"
+ },
+ {
+  "name": "chassis_front_crossmember",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/chassis_front_crossmember.stl",
+  "color": [
+   0.7,
+   0.72,
+   0.75
+  ],
+  "material": "Al6061-T6",
+  "category": "structure"
+ },
+ {
+  "name": "left_hip_roll_motor_mount",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/left_hip_roll_motor_mount.stl",
+  "color": [
+   0.7,
+   0.72,
+   0.75
+  ],
+  "material": "Al6061-T6",
+  "category": "structure"
+ },
+ {
+  "name": "left_hip_roll_front_bearing_support",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/left_hip_roll_front_bearing_support.stl",
+  "color": [
+   0.7,
+   0.72,
+   0.75
+  ],
+  "material": "Al6061-T6",
+  "category": "structure"
+ },
+ {
+  "name": "left_hip_roll_bearing_6801",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/left_hip_roll_bearing_6801.stl",
+  "color": [
+   0.55,
+   0.56,
+   0.58
+  ],
+  "material": "purchased",
+  "category": "bearing"
+ },
+ {
+  "name": "left_hip_roll_bearing_cap",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/left_hip_roll_bearing_cap.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "PETG (printed, eff.)",
+  "category": "cosmetic"
+ },
+ {
+  "name": "left_hip_roll_actuator",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/left_hip_roll_actuator.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "purchased",
+  "category": "actuator"
+ },
+ {
+  "name": "right_hip_roll_motor_mount",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/right_hip_roll_motor_mount.stl",
+  "color": [
+   0.7,
+   0.72,
+   0.75
+  ],
+  "material": "Al6061-T6",
+  "category": "structure"
+ },
+ {
+  "name": "right_hip_roll_front_bearing_support",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/right_hip_roll_front_bearing_support.stl",
+  "color": [
+   0.7,
+   0.72,
+   0.75
+  ],
+  "material": "Al6061-T6",
+  "category": "structure"
+ },
+ {
+  "name": "right_hip_roll_bearing_6801",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/right_hip_roll_bearing_6801.stl",
+  "color": [
+   0.55,
+   0.56,
+   0.58
+  ],
+  "material": "purchased",
+  "category": "bearing"
+ },
+ {
+  "name": "right_hip_roll_bearing_cap",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/right_hip_roll_bearing_cap.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "PETG (printed, eff.)",
+  "category": "cosmetic"
+ },
+ {
+  "name": "right_hip_roll_actuator",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/right_hip_roll_actuator.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "purchased",
+  "category": "actuator"
+ },
+ {
+  "name": "torso_hoop_shell",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/torso_hoop_shell.stl",
+  "color": [
+   0.45,
+   0.47,
+   0.5
+  ],
+  "material": "PETG-CF (printed, eff.)",
+  "category": "structure"
+ },
+ {
+  "name": "electronics_plate_lower",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/electronics_plate_lower.stl",
+  "color": [
+   0.18,
+   0.18,
+   0.2
+  ],
+  "material": "FR4/G10",
+  "category": "structure"
+ },
+ {
+  "name": "electronics_plate_upper",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/electronics_plate_upper.stl",
+  "color": [
+   0.18,
+   0.18,
+   0.2
+  ],
+  "material": "FR4/G10",
+  "category": "structure"
+ },
+ {
+  "name": "tray_standoffs",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/tray_standoffs.stl",
+  "color": [
+   0.7,
+   0.72,
+   0.75
+  ],
+  "material": "Al6061-T6",
+  "category": "structure"
+ },
+ {
+  "name": "battery_enclosure",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/battery_enclosure.stl",
+  "color": [
+   0.45,
+   0.47,
+   0.5
+  ],
+  "material": "PETG-CF (printed, eff.)",
+  "category": "structure"
+ },
+ {
+  "name": "battery_cell_00",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/battery_cell_00.stl",
+  "color": [
+   0.15,
+   0.3,
+   0.65
+  ],
+  "material": "purchased",
+  "category": "battery"
+ },
+ {
+  "name": "battery_cell_01",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/battery_cell_01.stl",
+  "color": [
+   0.15,
+   0.3,
+   0.65
+  ],
+  "material": "purchased",
+  "category": "battery"
+ },
+ {
+  "name": "battery_cell_02",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/battery_cell_02.stl",
+  "color": [
+   0.15,
+   0.3,
+   0.65
+  ],
+  "material": "purchased",
+  "category": "battery"
+ },
+ {
+  "name": "battery_cell_10",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/battery_cell_10.stl",
+  "color": [
+   0.15,
+   0.3,
+   0.65
+  ],
+  "material": "purchased",
+  "category": "battery"
+ },
+ {
+  "name": "battery_cell_11",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/battery_cell_11.stl",
+  "color": [
+   0.15,
+   0.3,
+   0.65
+  ],
+  "material": "purchased",
+  "category": "battery"
+ },
+ {
+  "name": "battery_cell_12",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/battery_cell_12.stl",
+  "color": [
+   0.15,
+   0.3,
+   0.65
+  ],
+  "material": "purchased",
+  "category": "battery"
+ },
+ {
+  "name": "bms_6s",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/bms_6s.stl",
+  "color": [
+   0.05,
+   0.4,
+   0.2
+  ],
+  "material": "purchased",
+  "category": "electronics"
+ },
+ {
+  "name": "power_distribution_board",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/power_distribution_board.stl",
+  "color": [
+   0.75,
+   0.1,
+   0.12
+  ],
+  "material": "purchased",
+  "category": "electronics"
+ },
+ {
+  "name": "anti_spark_switch",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/anti_spark_switch.stl",
+  "color": [
+   0.18,
+   0.18,
+   0.2
+  ],
+  "material": "purchased",
+  "category": "electronics"
+ },
+ {
+  "name": "dcdc_5v",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/dcdc_5v.stl",
+  "color": [
+   0.05,
+   0.4,
+   0.2
+  ],
+  "material": "purchased",
+  "category": "electronics"
+ },
+ {
+  "name": "base_wiring_harness",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/base_wiring_harness.stl",
+  "color": [
+   0.95,
+   0.45,
+   0.05
+  ],
+  "material": "purchased",
+  "category": "electronics"
+ },
+ {
+  "name": "controller_board",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/controller_board.stl",
+  "color": [
+   0.05,
+   0.4,
+   0.2
+  ],
+  "material": "purchased",
+  "category": "electronics"
+ },
+ {
+  "name": "imu_bracket",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/imu_bracket.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "PETG (printed, eff.)",
+  "category": "structure"
+ },
+ {
+  "name": "imu_board",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/imu_board.stl",
+  "color": [
+   0.75,
+   0.1,
+   0.12
+  ],
+  "material": "purchased",
+  "category": "electronics"
+ },
+ {
+  "name": "sbc_raspberry_pi5",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/sbc_raspberry_pi5.stl",
+  "color": [
+   0.05,
+   0.4,
+   0.2
+  ],
+  "material": "purchased",
+  "category": "electronics"
+ },
+ {
+  "name": "front_sensor_panel",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/front_sensor_panel.stl",
+  "color": [
+   0.45,
+   0.47,
+   0.5
+  ],
+  "material": "PETG (printed, eff.)",
+  "category": "cosmetic"
+ },
+ {
+  "name": "front_camera",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/front_camera.stl",
+  "color": [
+   0.05,
+   0.4,
+   0.2
+  ],
+  "material": "purchased",
+  "category": "electronics"
+ },
+ {
+  "name": "estop_bracket",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/estop_bracket.stl",
+  "color": [
+   0.45,
+   0.47,
+   0.5
+  ],
+  "material": "PETG (printed, eff.)",
+  "category": "structure"
+ },
+ {
+  "name": "estop_button",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/estop_button.stl",
+  "color": [
+   0.75,
+   0.1,
+   0.12
+  ],
+  "material": "purchased",
+  "category": "electronics"
+ },
+ {
+  "name": "left_chassis_cable_guide_0",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/left_chassis_cable_guide_0.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "PETG (printed, eff.)",
+  "category": "cable"
+ },
+ {
+  "name": "left_chassis_cable_guide_1",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/left_chassis_cable_guide_1.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "PETG (printed, eff.)",
+  "category": "cable"
+ },
+ {
+  "name": "right_chassis_cable_guide_0",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/right_chassis_cable_guide_0.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "PETG (printed, eff.)",
+  "category": "cable"
+ },
+ {
+  "name": "right_chassis_cable_guide_1",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/right_chassis_cable_guide_1.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "PETG (printed, eff.)",
+  "category": "cable"
+ },
+ {
+  "name": "left_hip_bracket",
+  "link": "left_hip_link",
+  "mesh": "meshes/visual/components/left_hip_bracket.stl",
+  "color": [
+   0.7,
+   0.72,
+   0.75
+  ],
+  "material": "Al6061-T6",
+  "category": "structure"
+ },
+ {
+  "name": "left_hip_roll_stub_axle",
+  "link": "left_hip_link",
+  "mesh": "meshes/visual/components/left_hip_roll_stub_axle.stl",
+  "color": [
+   0.55,
+   0.56,
+   0.58
+  ],
+  "material": "Steel (axle)",
+  "category": "bearing"
+ },
+ {
+  "name": "left_hip_pitch_actuator",
+  "link": "left_hip_link",
+  "mesh": "meshes/visual/components/left_hip_pitch_actuator.stl",
+  "color": [
+   0.08,
+   0.08,
+   0.09
+  ],
+  "material": "purchased",
+  "category": "actuator"
+ },
+ {
+  "name": "left_thigh_plate",
+  "link": "left_thigh_link",
+  "mesh": "meshes/visual/components/left_thigh_plate.stl",
+  "color": [
+   0.45,
+   0.47,
+   0.5
+  ],
+  "material": "Al6061-T6",
+  "category": "structure"
+ },
+ {
+  "name": "left_knee_actuator",
+  "link": "left_thigh_link",
+  "mesh": "meshes/visual/components/left_knee_actuator.stl",
+  "color": [
+   0.08,
+   0.08,
+   0.09
+  ],
+  "material": "purchased",
+  "category": "actuator"
+ },
+ {
+  "name": "left_knee_joint_cover",
+  "link": "left_thigh_link",
+  "mesh": "meshes/visual/components/left_knee_joint_cover.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "PETG (printed, eff.)",
+  "category": "cosmetic"
+ },
+ {
+  "name": "left_thigh_cable_clip",
+  "link": "left_thigh_link",
+  "mesh": "meshes/visual/components/left_thigh_cable_clip.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "PETG (printed, eff.)",
+  "category": "cable"
+ },
+ {
+  "name": "left_thigh_harness",
+  "link": "left_thigh_link",
+  "mesh": "meshes/visual/components/left_thigh_harness.stl",
+  "color": [
+   0.95,
+   0.45,
+   0.05
+  ],
+  "material": "purchased",
+  "category": "cable"
+ },
+ {
+  "name": "left_shin_plate",
+  "link": "left_shin_link",
+  "mesh": "meshes/visual/components/left_shin_plate.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "Al6061-T6",
+  "category": "structure"
+ },
+ {
+  "name": "left_wheel_motor",
+  "link": "left_shin_link",
+  "mesh": "meshes/visual/components/left_wheel_motor.stl",
+  "color": [
+   0.08,
+   0.08,
+   0.09
+  ],
+  "material": "purchased",
+  "category": "actuator"
+ },
+ {
+  "name": "left_wheel_drive_housing",
+  "link": "left_shin_link",
+  "mesh": "meshes/visual/components/left_wheel_drive_housing.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "PETG (printed, eff.)",
+  "category": "cosmetic"
+ },
+ {
+  "name": "left_shin_cable_clip",
+  "link": "left_shin_link",
+  "mesh": "meshes/visual/components/left_shin_cable_clip.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "PETG (printed, eff.)",
+  "category": "cable"
+ },
+ {
+  "name": "left_shin_harness",
+  "link": "left_shin_link",
+  "mesh": "meshes/visual/components/left_shin_harness.stl",
+  "color": [
+   0.95,
+   0.45,
+   0.05
+  ],
+  "material": "purchased",
+  "category": "cable"
+ },
+ {
+  "name": "left_wheel_hub",
+  "link": "left_wheel_link",
+  "mesh": "meshes/visual/components/left_wheel_hub.stl",
+  "color": [
+   0.7,
+   0.72,
+   0.75
+  ],
+  "material": "Al6061-T6",
+  "category": "wheel"
+ },
+ {
+  "name": "left_wheel_rim",
+  "link": "left_wheel_link",
+  "mesh": "meshes/visual/components/left_wheel_rim.stl",
+  "color": [
+   0.18,
+   0.18,
+   0.2
+  ],
+  "material": "Nylon PA12 rim",
+  "category": "wheel"
+ },
+ {
+  "name": "left_wheel_tyre",
+  "link": "left_wheel_link",
+  "mesh": "meshes/visual/components/left_wheel_tyre.stl",
+  "color": [
+   0.05,
+   0.05,
+   0.05
+  ],
+  "material": "TPU 95A tyre",
+  "category": "wheel"
+ },
+ {
+  "name": "right_hip_bracket",
+  "link": "right_hip_link",
+  "mesh": "meshes/visual/components/right_hip_bracket.stl",
+  "color": [
+   0.7,
+   0.72,
+   0.75
+  ],
+  "material": "Al6061-T6",
+  "category": "structure"
+ },
+ {
+  "name": "right_hip_roll_stub_axle",
+  "link": "right_hip_link",
+  "mesh": "meshes/visual/components/right_hip_roll_stub_axle.stl",
+  "color": [
+   0.55,
+   0.56,
+   0.58
+  ],
+  "material": "Steel (axle)",
+  "category": "bearing"
+ },
+ {
+  "name": "right_hip_pitch_actuator",
+  "link": "right_hip_link",
+  "mesh": "meshes/visual/components/right_hip_pitch_actuator.stl",
+  "color": [
+   0.08,
+   0.08,
+   0.09
+  ],
+  "material": "purchased",
+  "category": "actuator"
+ },
+ {
+  "name": "right_thigh_plate",
+  "link": "right_thigh_link",
+  "mesh": "meshes/visual/components/right_thigh_plate.stl",
+  "color": [
+   0.45,
+   0.47,
+   0.5
+  ],
+  "material": "Al6061-T6",
+  "category": "structure"
+ },
+ {
+  "name": "right_knee_actuator",
+  "link": "right_thigh_link",
+  "mesh": "meshes/visual/components/right_knee_actuator.stl",
+  "color": [
+   0.08,
+   0.08,
+   0.09
+  ],
+  "material": "purchased",
+  "category": "actuator"
+ },
+ {
+  "name": "right_knee_joint_cover",
+  "link": "right_thigh_link",
+  "mesh": "meshes/visual/components/right_knee_joint_cover.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "PETG (printed, eff.)",
+  "category": "cosmetic"
+ },
+ {
+  "name": "right_thigh_cable_clip",
+  "link": "right_thigh_link",
+  "mesh": "meshes/visual/components/right_thigh_cable_clip.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "PETG (printed, eff.)",
+  "category": "cable"
+ },
+ {
+  "name": "right_thigh_harness",
+  "link": "right_thigh_link",
+  "mesh": "meshes/visual/components/right_thigh_harness.stl",
+  "color": [
+   0.95,
+   0.45,
+   0.05
+  ],
+  "material": "purchased",
+  "category": "cable"
+ },
+ {
+  "name": "right_shin_plate",
+  "link": "right_shin_link",
+  "mesh": "meshes/visual/components/right_shin_plate.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "Al6061-T6",
+  "category": "structure"
+ },
+ {
+  "name": "right_wheel_motor",
+  "link": "right_shin_link",
+  "mesh": "meshes/visual/components/right_wheel_motor.stl",
+  "color": [
+   0.08,
+   0.08,
+   0.09
+  ],
+  "material": "purchased",
+  "category": "actuator"
+ },
+ {
+  "name": "right_wheel_drive_housing",
+  "link": "right_shin_link",
+  "mesh": "meshes/visual/components/right_wheel_drive_housing.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "PETG (printed, eff.)",
+  "category": "cosmetic"
+ },
+ {
+  "name": "right_shin_cable_clip",
+  "link": "right_shin_link",
+  "mesh": "meshes/visual/components/right_shin_cable_clip.stl",
+  "color": [
+   0.1,
+   0.78,
+   0.8
+  ],
+  "material": "PETG (printed, eff.)",
+  "category": "cable"
+ },
+ {
+  "name": "right_shin_harness",
+  "link": "right_shin_link",
+  "mesh": "meshes/visual/components/right_shin_harness.stl",
+  "color": [
+   0.95,
+   0.45,
+   0.05
+  ],
+  "material": "purchased",
+  "category": "cable"
+ },
+ {
+  "name": "right_wheel_hub",
+  "link": "right_wheel_link",
+  "mesh": "meshes/visual/components/right_wheel_hub.stl",
+  "color": [
+   0.7,
+   0.72,
+   0.75
+  ],
+  "material": "Al6061-T6",
+  "category": "wheel"
+ },
+ {
+  "name": "right_wheel_rim",
+  "link": "right_wheel_link",
+  "mesh": "meshes/visual/components/right_wheel_rim.stl",
+  "color": [
+   0.18,
+   0.18,
+   0.2
+  ],
+  "material": "Nylon PA12 rim",
+  "category": "wheel"
+ },
+ {
+  "name": "right_wheel_tyre",
+  "link": "right_wheel_link",
+  "mesh": "meshes/visual/components/right_wheel_tyre.stl",
+  "color": [
+   0.05,
+   0.05,
+   0.05
+  ],
+  "material": "TPU 95A tyre",
+  "category": "wheel"
+ },
+ {
+  "name": "base_link_fasteners",
+  "link": "base_link",
+  "mesh": "meshes/visual/components/base_link_fasteners.stl",
+  "color": [
+   0.55,
+   0.56,
+   0.58
+  ],
+  "material": "steel",
+  "category": "fastener"
+ },
+ {
+  "name": "left_hip_link_fasteners",
+  "link": "left_hip_link",
+  "mesh": "meshes/visual/components/left_hip_link_fasteners.stl",
+  "color": [
+   0.55,
+   0.56,
+   0.58
+  ],
+  "material": "steel",
+  "category": "fastener"
+ },
+ {
+  "name": "left_thigh_link_fasteners",
+  "link": "left_thigh_link",
+  "mesh": "meshes/visual/components/left_thigh_link_fasteners.stl",
+  "color": [
+   0.55,
+   0.56,
+   0.58
+  ],
+  "material": "steel",
+  "category": "fastener"
+ },
+ {
+  "name": "left_shin_link_fasteners",
+  "link": "left_shin_link",
+  "mesh": "meshes/visual/components/left_shin_link_fasteners.stl",
+  "color": [
+   0.55,
+   0.56,
+   0.58
+  ],
+  "material": "steel",
+  "category": "fastener"
+ },
+ {
+  "name": "left_wheel_link_fasteners",
+  "link": "left_wheel_link",
+  "mesh": "meshes/visual/components/left_wheel_link_fasteners.stl",
+  "color": [
+   0.55,
+   0.56,
+   0.58
+  ],
+  "material": "steel",
+  "category": "fastener"
+ },
+ {
+  "name": "right_hip_link_fasteners",
+  "link": "right_hip_link",
+  "mesh": "meshes/visual/components/right_hip_link_fasteners.stl",
+  "color": [
+   0.55,
+   0.56,
+   0.58
+  ],
+  "material": "steel",
+  "category": "fastener"
+ },
+ {
+  "name": "right_thigh_link_fasteners",
+  "link": "right_thigh_link",
+  "mesh": "meshes/visual/components/right_thigh_link_fasteners.stl",
+  "color": [
+   0.55,
+   0.56,
+   0.58
+  ],
+  "material": "steel",
+  "category": "fastener"
+ },
+ {
+  "name": "right_shin_link_fasteners",
+  "link": "right_shin_link",
+  "mesh": "meshes/visual/components/right_shin_link_fasteners.stl",
+  "color": [
+   0.55,
+   0.56,
+   0.58
+  ],
+  "material": "steel",
+  "category": "fastener"
+ },
+ {
+  "name": "right_wheel_link_fasteners",
+  "link": "right_wheel_link",
+  "mesh": "meshes/visual/components/right_wheel_link_fasteners.stl",
+  "color": [
+   0.55,
+   0.56,
+   0.58
+  ],
+  "material": "steel",
+  "category": "fastener"
+ }
+]

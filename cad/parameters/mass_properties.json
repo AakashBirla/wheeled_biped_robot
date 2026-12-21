@@ -1,0 +1,5465 @@
+{
+ "units": {
+  "mass": "kg",
+  "length": "m (com), mm where suffixed",
+  "inertia": "kg*m^2"
+ },
+ "note": "Link COM and inertia are expressed in the LINK frame (URDF convention, inertia about COM).",
+ "links": {
+  "base_link": {
+   "mass": 1.8106763576540248,
+   "com": [
+    -0.04399122746212752,
+    9.470642957435686e-10,
+    -0.004160435726089093
+   ],
+   "inertia": [
+    [
+     0.005385535155605742,
+     2.939952218387206e-11,
+     0.00028643753111078
+    ],
+    [
+     2.939952218387206e-11,
+     0.005716328590872611,
+     -5.8203599080471264e-12
+    ],
+    [
+     0.00028643753111078,
+     -5.8203599080471264e-12,
+     0.00531851940694503
+    ]
+   ],
+   "principal": [
+    0.005063636510148815,
+    0.005640418052401953,
+    0.005716328590872618
+   ],
+   "n_parts": 50
+  },
+  "left_hip_link": {
+   "mass": 0.42009141881176876,
+   "com": [
+    0.04133140999058442,
+    0.001016378097693688,
+    -2.274393433708682e-18
+   ],
+   "inertia": [
+    [
+     0.00016446596803749067,
+     2.1467729609850543e-07,
+     -6.6174449004242214e-21
+    ],
+    [
+     2.1467729609850543e-07,
+     0.0002642617922601626,
+     -2.541098841762901e-21
+    ],
+    [
+     -6.6174449004242214e-21,
+     -2.541098841762901e-21,
+     0.0002739800463185062
+    ]
+   ],
+   "principal": [
+    0.00016446550623331642,
+    0.0002642622540643368,
+    0.00027398004631850627
+   ],
+   "n_parts": 13
+  },
+  "left_thigh_link": {
+   "mass": 0.4644370427996804,
+   "com": [
+    0.0006063812186519977,
+    -0.01289162457465542,
+    -0.08329185310304389
+   ],
+   "inertia": [
+    [
+     0.0006900595325818999,
+     -2.825118973299453e-06,
+     -8.646466792812518e-06
+    ],
+    [
+     -2.825118973299453e-06,
+     0.0006624868467381207,
+     -0.00013038701915451108
+    ],
+    [
+     -8.646466792812518e-06,
+     -0.00013038701915451108,
+     0.0002173050717260034
+    ]
+   ],
+   "principal": [
+    0.00018176561608353777,
+    0.000690194027871546,
+    0.0006978918070909404
+   ],
+   "n_parts": 15
+  },
+  "left_shin_link": {
+   "mass": 0.2805715892976091,
+   "com": [
+    -0.0007591987504267784,
+    0.008087100700799826,
+    -0.07792631210661012
+   ],
+   "inertia": [
+    [
+     0.0004362570552642003,
+     -3.6397164854370906e-06,
+     5.9335245713041885e-06
+    ],
+    [
+     -3.6397164854370906e-06,
+     0.00042609181849038514,
+     7.754566586850786e-05
+    ],
+    [
+     5.9335245713041885e-06,
+     7.754566586850786e-05,
+     9.48425104183687e-05
+    ]
+   ],
+   "principal": [
+    7.746704863245673e-05,
+    0.000435707048660597,
+    0.0004440172868799003
+   ],
+   "n_parts": 15
+  },
+  "left_wheel_link": {
+   "mass": 0.11571047956856073,
+   "com": [
+    1.3037071872213124e-13,
+    0.019685183850485947,
+    9.350904363737456e-13
+   ],
+   "inertia": [
+    [
+     4.744415353768191e-05,
+     -6.659859724052376e-17,
+     -1.5651093933931085e-16
+    ],
+    [
+     -6.659859724052376e-17,
+     6.943719865682629e-05,
+     -4.794974050257041e-16
+    ],
+    [
+     -1.5651093933931085e-16,
+     -4.794974050257041e-16,
+     4.7444153536602935e-05
+    ]
+   ],
+   "principal": [
+    4.74441535365807e-05,
+    4.744415353770415e-05,
+    6.94371986568263e-05
+   ],
+   "n_parts": 4
+  },
+  "right_hip_link": {
+   "mass": 0.42009141881176876,
+   "com": [
+    0.04133140999058442,
+    -0.001016378097693685,
+    -2.274393433708682e-18
+   ],
+   "inertia": [
+    [
+     0.0001644659680374907,
+     -2.1467729609851035e-07,
+     -7.252719610864947e-21
+    ],
+    [
+     -2.1467729609851035e-07,
+     0.0002642617922601626,
+     1.7999450129153882e-21
+    ],
+    [
+     -7.252719610864947e-21,
+     1.7999450129153882e-21,
+     0.0002739800463185064
+    ]
+   ],
+   "principal": [
+    0.00016446550623331645,
+    0.00026426225406433687,
+    0.0002739800463185064
+   ],
+   "n_parts": 13
+  },
+  "right_thigh_link": {
+   "mass": 0.4644370427996804,
+   "com": [
+    0.0006063812186519977,
+    0.01289162457465542,
+    -0.08329185310304389
+   ],
+   "inertia": [
+    [
+     0.0006900595325818999,
+     2.825118973299453e-06,
+     -8.646466792812518e-06
+    ],
+    [
+     2.825118973299453e-06,
+     0.0006624868467381207,
+     0.00013038701915451108
+    ],
+    [
+     -8.646466792812518e-06,
+     0.00013038701915451108,
+     0.0002173050717260034
+    ]
+   ],
+   "principal": [
+    0.00018176561608353777,
+    0.000690194027871546,
+    0.0006978918070909404
+   ],
+   "n_parts": 15
+  },
+  "right_shin_link": {
+   "mass": 0.2805715892976091,
+   "com": [
+    -0.0007591987504267784,
+    -0.008087100700799826,
+    -0.07792631210661012
+   ],
+   "inertia": [
+    [
+     0.0004362570552642003,
+     3.6397164854370906e-06,
+     5.9335245713041885e-06
+    ],
+    [
+     3.6397164854370906e-06,
+     0.00042609181849038514,
+     -7.754566586850786e-05
+    ],
+    [
+     5.9335245713041885e-06,
+     -7.754566586850786e-05,
+     9.48425104183687e-05
+    ]
+   ],
+   "principal": [
+    7.746704863245673e-05,
+    0.000435707048660597,
+    0.0004440172868799003
+   ],
+   "n_parts": 15
+  },
+  "right_wheel_link": {
+   "mass": 0.11571047956856075,
+   "com": [
+    1.303707205451838e-13,
+    -0.019685183850485937,
+    9.351034410765176e-13
+   ],
+   "inertia": [
+    [
+     4.7444153537682746e-05,
+     6.659859450837909e-17,
+     -1.5651093652066642e-16
+    ],
+    [
+     6.659859450837909e-17,
+     6.943719865682678e-05,
+     4.793159253045472e-16
+    ],
+    [
+     -1.5651093652066642e-16,
+     4.793159253045472e-16,
+     4.744415353660304e-05
+    ]
+   ],
+   "principal": [
+    4.744415353658081e-05,
+    4.744415353770497e-05,
+    6.94371986568268e-05
+   ],
+   "n_parts": 4
+  }
+ },
+ "whole_robot": {
+  "zero": {
+   "mass": 4.372297418609263,
+   "com_base_mm": [
+    -18.507104126622792,
+    3.9220272035480034e-07,
+    -52.83885164601995
+   ],
+   "inertia_about_com": [
+    [
+     0.03957973467752395,
+     7.31003829787958e-11,
+     0.004196375055728057
+    ],
+    [
+     7.31003829787958e-11,
+     0.03185999828896492,
+     -8.929541806500241e-11
+    ],
+    [
+     0.004196375055728057,
+     -8.929541806500241e-11,
+     0.018823310054033635
+    ]
+   ],
+   "com_height_above_ground_mm": 182.16114835398005,
+   "wheel_axle_base_mm": [
+    0.0,
+    74.9,
+    -200.0
+   ],
+   "com_minus_axle_x_mm": -18.507104126622792,
+   "top_above_ground_mm": 335.0
+  },
+  "stand": {
+   "mass": 4.372297418609263,
+   "com_base_mm": [
+    -6.921654428237376,
+    3.9220272035480034e-07,
+    -43.782966871390784
+   ],
+   "inertia_about_com": [
+    [
+     0.032129844234364754,
+     9.296742425912198e-11,
+     0.005393004567671356
+    ],
+    [
+     9.296742425912198e-11,
+     0.0283666060734693,
+     -7.376614336723764e-11
+    ],
+    [
+     0.005393004567671357,
+     -7.376614336723764e-11,
+     0.022779808281697202
+    ]
+   ],
+   "com_height_above_ground_mm": 156.28415611054487,
+   "wheel_axle_base_mm": [
+    7.105427357601002e-15,
+    74.9,
+    -165.06712298193565
+   ],
+   "com_minus_axle_x_mm": -6.9216544282373835,
+   "top_above_ground_mm": 300.06712298193565
+  },
+  "crouch": {
+   "mass": 4.372297418609263,
+   "com_base_mm": [
+    0.21146938977235902,
+    3.9220272035480034e-07,
+    -22.396626539801417
+   ],
+   "inertia_about_com": [
+    [
+     0.020286561828564274,
+     1.0519949724573574e-10,
+     0.0032085645366078434
+    ],
+    [
+     1.0519949724573574e-10,
+     0.02102311451555823,
+     -3.709227076962446e-11
+    ],
+    [
+     0.0032085645366078434,
+     -3.709227076962446e-11,
+     0.02727959912958661
+    ]
+   ],
+   "com_height_above_ground_mm": 94.30086163703004,
+   "wheel_axle_base_mm": [
+    0.0,
+    74.9,
+    -81.69748817683146
+   ],
+   "com_minus_axle_x_mm": 0.21146938977235902,
+   "top_above_ground_mm": 216.69748817683146
+  },
+  "fold": {
+   "mass": 4.372297418609263,
+   "com_base_mm": [
+    5.93183404800079,
+    3.9220272035480034e-07,
+    -11.872290766255743
+   ],
+   "inertia_about_com": [
+    [
+     0.018980237308936932,
+     1.1500893228218179e-10,
+     0.0009196982385045538
+    ],
+    [
+     1.1500893228218179e-10,
+     0.02150122384550823,
+     -1.9044856837402424e-11
+    ],
+    [
+     0.0009196982385045539,
+     -1.9044856837402424e-11,
+     0.029064032979163955
+    ]
+   ],
+   "com_height_above_ground_mm": 90.6949179119443,
+   "wheel_axle_base_mm": [
+    26.2068311821872,
+    74.9,
+    -67.56720867820005
+   ],
+   "com_minus_axle_x_mm": -20.27499713418641,
+   "top_above_ground_mm": 202.56720867820005
+  }
+ },
+ "parts": [
+  {
+   "name": "chassis_side_plate_left",
+   "link": "base_link",
+   "category": "structure",
+   "material": "Al6061-T6",
+   "mass_kg": 0.06738002985177678,
+   "volume_cm3": 24.95556661176918,
+   "density": 2700.0,
+   "mass_source": "Al6061-T6 @ 2700 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -0.021443350647328163,
+    0.0195,
+    -0.003443350647328174
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.4668472093580115e-05,
+     1.0058283805847169e-20,
+     2.124750103127724e-09
+    ],
+    [
+     1.0058283805847169e-20,
+     0.0001513635929842779,
+     6.28642737865448e-22
+    ],
+    [
+     2.124750103127724e-09,
+     6.28642737865448e-22,
+     0.00012679619093547534
+    ]
+   ],
+   "description": "Main chassis side plate, 3 mm, pocketed",
+   "process": "CNC / laser-cut 6061-T6",
+   "qty_group": "chassis_side_plate"
+  },
+  {
+   "name": "chassis_side_plate_right",
+   "link": "base_link",
+   "category": "structure",
+   "material": "Al6061-T6",
+   "mass_kg": 0.06738002985177678,
+   "volume_cm3": 24.95556661176918,
+   "density": 2700.0,
+   "mass_source": "Al6061-T6 @ 2700 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -0.021443350647328163,
+    -0.0195,
+    -0.003443350647328174
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.4668472093580115e-05,
+     -1.0058283805847169e-20,
+     2.124750103127724e-09
+    ],
+    [
+     -1.0058283805847169e-20,
+     0.0001513635929842779,
+     -6.28642737865448e-22
+    ],
+    [
+     2.124750103127724e-09,
+     -6.28642737865448e-22,
+     0.00012679619093547534
+    ]
+   ],
+   "description": "Main chassis side plate, 3 mm, pocketed",
+   "process": "CNC / laser-cut 6061-T6",
+   "qty_group": "chassis_side_plate"
+  },
+  {
+   "name": "chassis_floor_plate",
+   "link": "base_link",
+   "category": "structure",
+   "material": "Al6061-T6",
+   "mass_kg": 0.04626870562737063,
+   "volume_cm3": 17.1365576397669,
+   "density": 2700.0,
+   "mass_source": "Al6061-T6 @ 2700 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -0.022564487870115627,
+    -1.590279453364566e-19,
+    -0.036499999999999984
+   ],
+   "inertia_com_kgm2": [
+    [
+     7.340259823155875e-06,
+     -6.348436050755097e-22,
+     -2.0116567611694337e-20
+    ],
+    [
+     -6.348436050755097e-22,
+     8.427166643876124e-05,
+     -9.889540386251863e-24
+    ],
+    [
+     -2.0116567611694337e-20,
+     -9.889540386251863e-24,
+     9.154252320347593e-05
+    ]
+   ],
+   "description": "Chassis floor / battery-box interface, 3 mm",
+   "process": "CNC / laser-cut 6061-T6",
+   "qty_group": "chassis_floor_plate"
+  },
+  {
+   "name": "chassis_front_crossmember",
+   "link": "base_link",
+   "category": "structure",
+   "material": "Al6061-T6",
+   "mass_kg": 0.024494400000000003,
+   "volume_cm3": 9.072,
+   "density": 2700.0,
+   "mass_source": "Al6061-T6 @ 2700 kg/m^3 x CAD volume",
+   "com_link_m": [
+    0.05,
+    -5.639228061588096e-20,
+    -0.0034999999999999996
+   ],
+   "inertia_com_kgm2": [
+    [
+     1.0746918000000001e-05,
+     2.5899282718455652e-25,
+     -6.28642737865448e-22
+    ],
+    [
+     2.5899282718455652e-25,
+     8.134181999999981e-06,
+     -3.92901711165905e-23
+    ],
+    [
+     -6.28642737865448e-22,
+     -3.92901711165905e-23,
+     2.6780544e-06
+    ]
+   ],
+   "description": "Front crossmember 4 mm",
+   "process": "CNC 6061-T6",
+   "qty_group": "chassis_front_crossmember"
+  },
+  {
+   "name": "left_hip_roll_motor_mount",
+   "link": "base_link",
+   "category": "structure",
+   "material": "Al6061-T6",
+   "mass_kg": 0.058536449597840746,
+   "volume_cm3": 21.680166517718792,
+   "density": 2700.0,
+   "mass_source": "Al6061-T6 @ 2700 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -0.09200000000000005,
+    0.05353966375168005,
+    -8.3901080836221e-19
+   ],
+   "inertia_com_kgm2": [
+    [
+     4.0777510012009e-05,
+     -2.0116567611694339e-19,
+     -3.536115400493117e-22
+    ],
+    [
+     -2.0116567611694339e-19,
+     1.8919678343755292e-05,
+     -1.2543221988296162e-21
+    ],
+    [
+     -3.536115400493117e-22,
+     -1.2543221988296162e-21,
+     2.22090503658397e-05
+    ]
+   ],
+   "description": "Hip-roll actuator stator mount (rear bulkhead), 6 mm",
+   "process": "CNC 6061-T6",
+   "qty_group": "hip_roll_motor_mount"
+  },
+  {
+   "name": "left_hip_roll_front_bearing_support",
+   "link": "base_link",
+   "category": "structure",
+   "material": "Al6061-T6",
+   "mass_kg": 0.011884958441055946,
+   "volume_cm3": 4.401836459650351,
+   "density": 2700.0,
+   "mass_source": "Al6061-T6 @ 2700 kg/m^3 x CAD volume",
+   "com_link_m": [
+    0.047,
+    0.039014927959206865,
+    5.165427601126575e-20
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.7374765400189025e-06,
+     -5.029141902923584e-21,
+     -3.990408004028723e-23
+    ],
+    [
+     -5.029141902923584e-21,
+     7.208085423547766e-07,
+     -1.0374144369737713e-22
+    ],
+    [
+     -3.990408004028723e-23,
+     -1.0374144369737713e-22,
+     2.0879777483104616e-06
+    ]
+   ],
+   "description": "Front bearing support of hip-roll axis (6801 housing)",
+   "process": "CNC 6061-T6",
+   "qty_group": "hip_roll_front_bearing_support"
+  },
+  {
+   "name": "left_hip_roll_bearing_6801",
+   "link": "base_link",
+   "category": "bearing",
+   "material": "purchased",
+   "mass_kg": 0.006,
+   "volume_cm3": 1.1663162726452105,
+   "density": 5144.402200950152,
+   "mass_source": "6801-2RS 12x21x5 typical catalogue mass",
+   "com_link_m": [
+    0.047500000000000014,
+    0.053,
+    8.285386591083713e-19
+   ],
+   "inertia_com_kgm2": [
+    [
+     4.387500000000086e-07,
+     2.3955489513232153e-21,
+     -4.459487488730344e-23
+    ],
+    [
+     2.3955489513232153e-21,
+     2.3187499999999323e-07,
+     -3.5968325318939876e-23
+    ],
+    [
+     -4.459487488730344e-23,
+     -3.5968325318939876e-23,
+     2.3187499999999802e-07
+    ]
+   ],
+   "description": "Deep-groove ball bearing 6801-2RS (12x21x5)",
+   "process": "purchased",
+   "qty_group": "bearing_6801_2rs"
+  },
+  {
+   "name": "left_hip_roll_bearing_cap",
+   "link": "base_link",
+   "category": "cosmetic",
+   "material": "PETG (printed, eff.)",
+   "mass_kg": 0.0007735857750199506,
+   "volume_cm3": 1.3571680263507906,
+   "density": 570.0,
+   "mass_source": "PETG (printed, eff.) @ 570 kg/m^3 x CAD volume",
+   "com_link_m": [
+    0.0515,
+    0.053,
+    -1.2565154297139819e-18
+   ],
+   "inertia_com_kgm2": [
+    [
+     5.569817580143714e-08,
+     -2.6542693376541137e-22,
+     -8.586198418925045e-24
+    ],
+    [
+     -2.6542693376541137e-22,
+     2.842927723198431e-08,
+     -1.004423211270477e-23
+    ],
+    [
+     -8.586198418925045e-24,
+     -1.004423211270477e-23,
+     2.842927723198431e-08
+    ]
+   ],
+   "description": "Roll-axis joint cover",
+   "process": "FDM PETG",
+   "qty_group": "hip_roll_bearing_cap"
+  },
+  {
+   "name": "left_hip_roll_actuator",
+   "link": "base_link",
+   "category": "actuator",
+   "material": "purchased",
+   "mass_kg": 0.3,
+   "volume_cm3": 112.46518928202546,
+   "density": 2667.492065013106,
+   "mass_source": "Damiao handbook 2025 p.8: ~300 g",
+   "com_link_m": [
+    -0.06691788281420172,
+    0.053,
+    -1.8761607227832453e-18
+   ],
+   "inertia_com_kgm2": [
+    [
+     0.00011907683368765049,
+     -3.179898339525588e-19,
+     -1.698989169425089e-20
+    ],
+    [
+     -3.179898339525588e-19,
+     0.00010869770949167534,
+     -1.6167329814604582e-20
+    ],
+    [
+     -1.698989169425089e-20,
+     -1.6167329814604582e-20,
+     0.00010869770949167645
+    ]
+   ],
+   "description": "Damiao DM-J4310-2EC V1.1 (24 V) - hip roll (stator side; rotor modelled as armature)",
+   "process": "purchased",
+   "qty_group": "actuator_dm_j4310"
+  },
+  {
+   "name": "left_roll_stator_m3_0",
+   "link": "base_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.0965,
+    0.06855634918610402,
+    0.015556349186104044
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781250000002191e-09,
+     1.6333288304476468e-21,
+     0.0
+    ],
+    [
+     1.6333288304476468e-21,
+     2.640624999998621e-09,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     2.640625000001888e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_roll_stator_m3_1",
+   "link": "base_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.0965,
+    0.03744365081389596,
+    0.01555634918610405
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781250000000353e-09,
+     0.0,
+     2.041661038059558e-22
+    ],
+    [
+     0.0,
+     2.640625000000254e-09,
+     1.020830519029779e-22
+    ],
+    [
+     2.041661038059558e-22,
+     1.020830519029779e-22,
+     2.640625000000254e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_roll_stator_m3_2",
+   "link": "base_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.0965,
+    0.03744365081389596,
+    -0.015556349186104048
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781249999999741e-09,
+     0.0,
+     2.041661038059558e-22
+    ],
+    [
+     0.0,
+     2.6406250000018875e-09,
+     -1.020830519029779e-22
+    ],
+    [
+     2.041661038059558e-22,
+     -1.020830519029779e-22,
+     2.640625000000254e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_roll_stator_m3_3",
+   "link": "base_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.09650000000000003,
+    0.06855634918610405,
+    -0.01555634918610405
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781250000000558e-09,
+     -1.6333288304476468e-21,
+     4.083322076119117e-22
+    ],
+    [
+     -1.6333288304476468e-21,
+     2.6406249999953544e-09,
+     2.0416610380595585e-22
+    ],
+    [
+     4.083322076119117e-22,
+     2.0416610380595585e-22,
+     2.6406249999953544e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_hip_roll_motor_mount",
+   "link": "base_link",
+   "category": "structure",
+   "material": "Al6061-T6",
+   "mass_kg": 0.058536449597840746,
+   "volume_cm3": 21.680166517718792,
+   "density": 2700.0,
+   "mass_source": "Al6061-T6 @ 2700 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -0.09200000000000005,
+    -0.05353966375168005,
+    -8.3901080836221e-19
+   ],
+   "inertia_com_kgm2": [
+    [
+     4.0777510012009e-05,
+     2.0116567611694339e-19,
+     -3.536115400493117e-22
+    ],
+    [
+     2.0116567611694339e-19,
+     1.8919678343755292e-05,
+     1.2543221988296162e-21
+    ],
+    [
+     -3.536115400493117e-22,
+     1.2543221988296162e-21,
+     2.22090503658397e-05
+    ]
+   ],
+   "description": "Hip-roll actuator stator mount (rear bulkhead), 6 mm",
+   "process": "CNC 6061-T6",
+   "qty_group": "hip_roll_motor_mount"
+  },
+  {
+   "name": "right_hip_roll_front_bearing_support",
+   "link": "base_link",
+   "category": "structure",
+   "material": "Al6061-T6",
+   "mass_kg": 0.011884958441055946,
+   "volume_cm3": 4.401836459650351,
+   "density": 2700.0,
+   "mass_source": "Al6061-T6 @ 2700 kg/m^3 x CAD volume",
+   "com_link_m": [
+    0.047,
+    -0.039014927959206865,
+    5.165427601126575e-20
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.7374765400189025e-06,
+     5.029141902923584e-21,
+     -3.990408004028723e-23
+    ],
+    [
+     5.029141902923584e-21,
+     7.208085423547766e-07,
+     1.0374144369737713e-22
+    ],
+    [
+     -3.990408004028723e-23,
+     1.0374144369737713e-22,
+     2.0879777483104616e-06
+    ]
+   ],
+   "description": "Front bearing support of hip-roll axis (6801 housing)",
+   "process": "CNC 6061-T6",
+   "qty_group": "hip_roll_front_bearing_support"
+  },
+  {
+   "name": "right_hip_roll_bearing_6801",
+   "link": "base_link",
+   "category": "bearing",
+   "material": "purchased",
+   "mass_kg": 0.006,
+   "volume_cm3": 1.1663162726452105,
+   "density": 5144.402200950152,
+   "mass_source": "6801-2RS 12x21x5 typical catalogue mass",
+   "com_link_m": [
+    0.047500000000000014,
+    -0.053,
+    8.285386591083713e-19
+   ],
+   "inertia_com_kgm2": [
+    [
+     4.387500000000086e-07,
+     -2.3955489513232153e-21,
+     -4.459487488730344e-23
+    ],
+    [
+     -2.3955489513232153e-21,
+     2.3187499999999323e-07,
+     3.5968325318939876e-23
+    ],
+    [
+     -4.459487488730344e-23,
+     3.5968325318939876e-23,
+     2.3187499999999802e-07
+    ]
+   ],
+   "description": "Deep-groove ball bearing 6801-2RS (12x21x5)",
+   "process": "purchased",
+   "qty_group": "bearing_6801_2rs"
+  },
+  {
+   "name": "right_hip_roll_bearing_cap",
+   "link": "base_link",
+   "category": "cosmetic",
+   "material": "PETG (printed, eff.)",
+   "mass_kg": 0.0007735857750199506,
+   "volume_cm3": 1.3571680263507906,
+   "density": 570.0,
+   "mass_source": "PETG (printed, eff.) @ 570 kg/m^3 x CAD volume",
+   "com_link_m": [
+    0.0515,
+    -0.053,
+    -1.2565154297139819e-18
+   ],
+   "inertia_com_kgm2": [
+    [
+     5.569817580143714e-08,
+     2.6542693376541137e-22,
+     -8.586198418925045e-24
+    ],
+    [
+     2.6542693376541137e-22,
+     2.842927723198431e-08,
+     1.004423211270477e-23
+    ],
+    [
+     -8.586198418925045e-24,
+     1.004423211270477e-23,
+     2.842927723198431e-08
+    ]
+   ],
+   "description": "Roll-axis joint cover",
+   "process": "FDM PETG",
+   "qty_group": "hip_roll_bearing_cap"
+  },
+  {
+   "name": "right_hip_roll_actuator",
+   "link": "base_link",
+   "category": "actuator",
+   "material": "purchased",
+   "mass_kg": 0.3,
+   "volume_cm3": 112.46518928202546,
+   "density": 2667.492065013106,
+   "mass_source": "Damiao handbook 2025 p.8: ~300 g",
+   "com_link_m": [
+    -0.06691788281420172,
+    -0.053,
+    -1.8761607227832453e-18
+   ],
+   "inertia_com_kgm2": [
+    [
+     0.00011907683368765034,
+     3.179898339525588e-19,
+     -1.698989169425089e-20
+    ],
+    [
+     3.179898339525588e-19,
+     0.00010869770949167534,
+     -6.8124042796233e-21
+    ],
+    [
+     -1.698989169425089e-20,
+     -6.8124042796233e-21,
+     0.00010869770949167645
+    ]
+   ],
+   "description": "Damiao DM-J4310-2EC V1.1 (24 V) - hip roll (stator side; rotor modelled as armature)",
+   "process": "purchased",
+   "qty_group": "actuator_dm_j4310"
+  },
+  {
+   "name": "right_roll_stator_m3_0",
+   "link": "base_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.0965,
+    -0.06855634918610402,
+    0.015556349186104044
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781250000002191e-09,
+     -1.6333288304476468e-21,
+     0.0
+    ],
+    [
+     -1.6333288304476468e-21,
+     2.640624999998621e-09,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     2.640625000001888e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_roll_stator_m3_1",
+   "link": "base_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.0965,
+    -0.03744365081389596,
+    0.015556349186104048
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781250000000557e-09,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     2.640625000000254e-09,
+     2.041661038059558e-22
+    ],
+    [
+     0.0,
+     2.041661038059558e-22,
+     2.640625000000254e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_roll_stator_m3_2",
+   "link": "base_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.0965,
+    -0.03744365081389596,
+    -0.015556349186104048
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781249999999741e-09,
+     0.0,
+     2.041661038059558e-22
+    ],
+    [
+     0.0,
+     2.6406250000018875e-09,
+     1.020830519029779e-22
+    ],
+    [
+     2.041661038059558e-22,
+     1.020830519029779e-22,
+     2.640625000000254e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_roll_stator_m3_3",
+   "link": "base_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.09650000000000003,
+    -0.06855634918610405,
+    -0.01555634918610405
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781250000000558e-09,
+     1.6333288304476468e-21,
+     4.083322076119117e-22
+    ],
+    [
+     1.6333288304476468e-21,
+     2.6406249999953544e-09,
+     -2.0416610380595585e-22
+    ],
+    [
+     4.083322076119117e-22,
+     -2.0416610380595585e-22,
+     2.6406249999953544e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "torso_hoop_shell",
+   "link": "base_link",
+   "category": "structure",
+   "material": "PETG-CF (printed, eff.)",
+   "mass_kg": 0.10953641102412005,
+   "volume_cm3": 187.24172824635906,
+   "density": 585.0,
+   "mass_source": "PETG-CF (printed, eff.) @ 585 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -0.023165162652157536,
+    1.5655314183266928e-08,
+    0.03138027682723497
+   ],
+   "inertia_com_kgm2": [
+    [
+     0.00022713894266806255,
+     6.511261904827802e-11,
+     -5.147879989283619e-06
+    ],
+    [
+     6.511261904827802e-11,
+     0.0004370524807393369,
+     5.512581110068743e-11
+    ],
+    [
+     -5.147879989283619e-06,
+     5.512581110068743e-11,
+     0.0002340715157811432
+    ]
+   ],
+   "description": "Upper torso 'halo' hoop shell (\u00d8140/\u00d8112 x 36)",
+   "process": "FDM PETG-CF, 3 perimeters, 25 % gyroid",
+   "qty_group": "torso_hoop_shell"
+  },
+  {
+   "name": "electronics_plate_lower",
+   "link": "base_link",
+   "category": "structure",
+   "material": "FR4/G10",
+   "mass_kg": 0.03774,
+   "volume_cm3": 20.4,
+   "density": 1850.0,
+   "mass_source": "FR4/G10 @ 1850 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -0.025,
+    -4.7369515717340006e-20,
+    0.0325
+   ],
+   "inertia_com_kgm2": [
+    [
+     1.4570785000000002e-05,
+     -7.262634937887926e-23,
+     0.0
+    ],
+    [
+     -7.262634937887926e-23,
+     3.1478305e-05,
+     1.1955344790805478e-38
+    ],
+    [
+     0.0,
+     1.1955344790805478e-38,
+     4.599248e-05
+    ]
+   ],
+   "description": "Lower electronics mounting plate (MCU, CAN, IMU)",
+   "process": "CNC G10 3 mm",
+   "qty_group": "electronics_plate_lower"
+  },
+  {
+   "name": "electronics_plate_upper",
+   "link": "base_link",
+   "category": "structure",
+   "material": "FR4/G10",
+   "mass_kg": 0.0279276,
+   "volume_cm3": 15.096,
+   "density": 1850.0,
+   "mass_source": "FR4/G10 @ 1850 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -0.025,
+    1.9203857723245953e-19,
+    0.0475
+   ],
+   "inertia_com_kgm2": [
+    [
+     1.07823809e-05,
+     -8.268230544672406e-24,
+     0.0
+    ],
+    [
+     -8.268230544672406e-24,
+     1.27652405e-05,
+     -4.782137916322191e-38
+    ],
+    [
+     0.0,
+     -4.782137916322191e-38,
+     2.3505730000000003e-05
+    ]
+   ],
+   "description": "Upper electronics mounting plate (SBC)",
+   "process": "CNC G10 3 mm",
+   "qty_group": "electronics_plate_upper"
+  },
+  {
+   "name": "tray_standoffs",
+   "link": "base_link",
+   "category": "structure",
+   "material": "Al6061-T6",
+   "mass_kg": 0.0036643536711471352,
+   "volume_cm3": 1.3571680263507908,
+   "density": 2700.0,
+   "mass_source": "Al6061-T6 @ 2700 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -0.025,
+    6.701415625141236e-19,
+    0.039999999999999994
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.925070317993201e-06,
+     3.192326403222978e-23,
+     1.257285475730896e-21
+    ],
+    [
+     3.192326403222978e-23,
+     3.3501353438462692e-06,
+     3.5361154004931454e-22
+    ],
+    [
+     1.257285475730896e-21,
+     3.5361154004931454e-22,
+     6.18726117373194e-06
+    ]
+   ],
+   "description": "4x M3 hex standoffs 12 mm",
+   "process": "purchased",
+   "qty_group": "standoff_m3_12"
+  },
+  {
+   "name": "battery_enclosure",
+   "link": "base_link",
+   "category": "structure",
+   "material": "PETG-CF (printed, eff.)",
+   "mass_kg": 0.02526732000000002,
+   "volume_cm3": 43.19200000000003,
+   "density": 585.0,
+   "mass_source": "PETG-CF (printed, eff.) @ 585 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -0.017480088905352846,
+    6.988297697510889e-19,
+    -0.07358677532876458
+   ],
+   "inertia_com_kgm2": [
+    [
+     1.670462552814973e-05,
+     1.5112364384825538e-21,
+     3.103819133321726e-07
+    ],
+    [
+     1.5112364384825538e-21,
+     4.420125234087783e-05,
+     -5.52624212232944e-22
+    ],
+    [
+     3.103819133321726e-07,
+     -5.52624212232944e-22,
+     4.227074721272827e-05
+    ]
+   ],
+   "description": "Battery enclosure, 2 mm walls, open top to floor plate",
+   "process": "FDM PETG-CF",
+   "qty_group": "battery_enclosure"
+  },
+  {
+   "name": "battery_cell_00",
+   "link": "base_link",
+   "category": "battery",
+   "material": "purchased",
+   "mass_kg": 0.046,
+   "volume_cm3": 17.283786142989605,
+   "density": 2661.453897857782,
+   "mass_source": "Molicel INR-18650-P28A datasheet: 46 g typ.",
+   "com_link_m": [
+    -0.0365,
+    -0.0093,
+    -0.0863
+   ],
+   "inertia_com_kgm2": [
+    [
+     1.9467200000000043e-06,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.7169193333333356e-05,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.7169193333333346e-05
+    ]
+   ],
+   "description": "Molicel INR-18650-P28A Li-ion cell (6S1P pack)",
+   "process": "purchased",
+   "qty_group": "cell_molicel_p28a"
+  },
+  {
+   "name": "battery_cell_01",
+   "link": "base_link",
+   "category": "battery",
+   "material": "purchased",
+   "mass_kg": 0.046,
+   "volume_cm3": 17.2837861429896,
+   "density": 2661.4538978577825,
+   "mass_source": "Molicel INR-18650-P28A datasheet: 46 g typ.",
+   "com_link_m": [
+    -0.03649999999999999,
+    -0.009300000000000001,
+    -0.0679
+   ],
+   "inertia_com_kgm2": [
+    [
+     1.946720000000084e-06,
+     -4.957344192746622e-21,
+     0.0
+    ],
+    [
+     -4.957344192746622e-21,
+     1.71691933333334e-05,
+     -4.957344192746622e-21
+    ],
+    [
+     0.0,
+     -4.957344192746622e-21,
+     1.7169193333333376e-05
+    ]
+   ],
+   "description": "Molicel INR-18650-P28A Li-ion cell (6S1P pack)",
+   "process": "purchased",
+   "qty_group": "cell_molicel_p28a"
+  },
+  {
+   "name": "battery_cell_02",
+   "link": "base_link",
+   "category": "battery",
+   "material": "purchased",
+   "mass_kg": 0.046,
+   "volume_cm3": 17.2837861429896,
+   "density": 2661.4538978577825,
+   "mass_source": "Molicel INR-18650-P28A datasheet: 46 g typ.",
+   "com_link_m": [
+    -0.03649999999999999,
+    -0.009300000000000001,
+    -0.0495
+   ],
+   "inertia_com_kgm2": [
+    [
+     1.9467200000000246e-06,
+     -4.957344192746622e-21,
+     -1.9829376770986488e-20
+    ],
+    [
+     -4.957344192746622e-21,
+     1.71691933333334e-05,
+     0.0
+    ],
+    [
+     -1.9829376770986488e-20,
+     0.0,
+     1.7169193333333376e-05
+    ]
+   ],
+   "description": "Molicel INR-18650-P28A Li-ion cell (6S1P pack)",
+   "process": "purchased",
+   "qty_group": "cell_molicel_p28a"
+  },
+  {
+   "name": "battery_cell_10",
+   "link": "base_link",
+   "category": "battery",
+   "material": "purchased",
+   "mass_kg": 0.046,
+   "volume_cm3": 17.283786142989605,
+   "density": 2661.453897857782,
+   "mass_source": "Molicel INR-18650-P28A datasheet: 46 g typ.",
+   "com_link_m": [
+    -0.0365,
+    0.0093,
+    -0.0863
+   ],
+   "inertia_com_kgm2": [
+    [
+     1.9467200000000043e-06,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.7169193333333356e-05,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.7169193333333346e-05
+    ]
+   ],
+   "description": "Molicel INR-18650-P28A Li-ion cell (6S1P pack)",
+   "process": "purchased",
+   "qty_group": "cell_molicel_p28a"
+  },
+  {
+   "name": "battery_cell_11",
+   "link": "base_link",
+   "category": "battery",
+   "material": "purchased",
+   "mass_kg": 0.046,
+   "volume_cm3": 17.2837861429896,
+   "density": 2661.4538978577825,
+   "mass_source": "Molicel INR-18650-P28A datasheet: 46 g typ.",
+   "com_link_m": [
+    -0.0365,
+    0.009300000000000001,
+    -0.0679
+   ],
+   "inertia_com_kgm2": [
+    [
+     1.9467200000000047e-06,
+     0.0,
+     1.9829376770986488e-20
+    ],
+    [
+     0.0,
+     1.716919333333336e-05,
+     4.957344192746622e-21
+    ],
+    [
+     1.9829376770986488e-20,
+     4.957344192746622e-21,
+     1.716919333333336e-05
+    ]
+   ],
+   "description": "Molicel INR-18650-P28A Li-ion cell (6S1P pack)",
+   "process": "purchased",
+   "qty_group": "cell_molicel_p28a"
+  },
+  {
+   "name": "battery_cell_12",
+   "link": "base_link",
+   "category": "battery",
+   "material": "purchased",
+   "mass_kg": 0.046,
+   "volume_cm3": 17.2837861429896,
+   "density": 2661.4538978577825,
+   "mass_source": "Molicel INR-18650-P28A datasheet: 46 g typ.",
+   "com_link_m": [
+    -0.0365,
+    0.009300000000000001,
+    -0.0495
+   ],
+   "inertia_com_kgm2": [
+    [
+     1.9467200000000047e-06,
+     0.0,
+     -9.914688385493244e-21
+    ],
+    [
+     0.0,
+     1.716919333333336e-05,
+     2.478672096373311e-21
+    ],
+    [
+     -9.914688385493244e-21,
+     2.478672096373311e-21,
+     1.716919333333336e-05
+    ]
+   ],
+   "description": "Molicel INR-18650-P28A Li-ion cell (6S1P pack)",
+   "process": "purchased",
+   "qty_group": "cell_molicel_p28a"
+  },
+  {
+   "name": "bms_6s",
+   "link": "base_link",
+   "category": "electronics",
+   "material": "purchased",
+   "mass_kg": 0.03,
+   "volume_cm3": 15.096,
+   "density": 1987.2813990461048,
+   "mass_source": "estimate (6S 30 A hardware BMS)",
+   "com_link_m": [
+    0.0165,
+    9.601928861622977e-20,
+    -0.07200000000000001
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.2500000000000294e-06,
+     -6.661338147750946e-24,
+     0.0
+    ],
+    [
+     -6.661338147750946e-24,
+     3.7824999999999998e-06,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     6.312499999999999e-06
+    ]
+   ],
+   "description": "6S 30 A Li-ion BMS (balance + protection)",
+   "process": "purchased",
+   "qty_group": "bms_6s_30a"
+  },
+  {
+   "name": "power_distribution_board",
+   "link": "base_link",
+   "category": "electronics",
+   "material": "purchased",
+   "mass_kg": 0.045,
+   "volume_cm3": 20.479999999999997,
+   "density": 2197.2656250000005,
+   "mass_source": "estimate: 2-layer 2 oz PCB + 4 fuse holders + INA228",
+   "com_link_m": [
+    -0.035,
+    -6.66133814775094e-20,
+    -0.004
+   ],
+   "inertia_com_kgm2": [
+    [
+     4.8000000000000015e-06,
+     -1.873501354054952e-24,
+     0.0
+    ],
+    [
+     -1.873501354054952e-24,
+     6.9599999999999994e-06,
+     -1.774937036747277e-39
+    ],
+    [
+     0.0,
+     -1.774937036747277e-39,
+     9.84e-06
+    ]
+   ],
+   "description": "Power distribution board: fuses, INA228 monitor, XT30 outputs",
+   "process": "custom PCB",
+   "qty_group": "pdb"
+  },
+  {
+   "name": "anti_spark_switch",
+   "link": "base_link",
+   "category": "electronics",
+   "material": "purchased",
+   "mass_kg": 0.04,
+   "volume_cm3": 17.92,
+   "density": 2232.142857142857,
+   "mass_source": "estimate",
+   "com_link_m": [
+    -0.035,
+    4.0285235464969965e-19,
+    0.014
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.4666666666666655e-06,
+     2.3188593902188713e-22,
+     0.0
+    ],
+    [
+     2.3188593902188713e-22,
+     6.186666666666661e-06,
+     -1.6240976817373718e-23
+    ],
+    [
+     0.0,
+     -1.6240976817373718e-23,
+     7.946666666666661e-06
+    ]
+   ],
+   "description": "Anti-spark main switch (E-stop interrupts its control loop)",
+   "process": "purchased",
+   "qty_group": "anti_spark_switch"
+  },
+  {
+   "name": "dcdc_5v",
+   "link": "base_link",
+   "category": "electronics",
+   "material": "purchased",
+   "mass_kg": 0.012,
+   "volume_cm3": 6.249999999999998,
+   "density": 1920.0000000000005,
+   "mass_source": "estimate (Pololu D36V50F5 class module)",
+   "com_link_m": [
+    0.0025,
+    0.0,
+    0.013000000000000003
+   ],
+   "inertia_com_kgm2": [
+    [
+     7.249999999999999e-07,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     7.249999999999999e-07,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.2500000000000005e-06
+    ]
+   ],
+   "description": "24 V -> 5 V 5.5 A buck (SBC + logic)",
+   "process": "purchased",
+   "qty_group": "dcdc_5v"
+  },
+  {
+   "name": "base_wiring_harness",
+   "link": "base_link",
+   "category": "electronics",
+   "material": "purchased",
+   "mass_kg": 0.06,
+   "volume_cm3": 3.6,
+   "density": 16666.666666666664,
+   "mass_source": "estimate: 16/20/26 AWG silicone wire + XT30/GH connectors",
+   "com_link_m": [
+    -0.025,
+    2.368475785867001e-20,
+    0.025500000000000002
+   ],
+   "inertia_com_kgm2": [
+    [
+     4.45e-07,
+     5.995204332975838e-24,
+     0.0
+    ],
+    [
+     5.995204332975838e-24,
+     4.0625e-05,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     4.082e-05
+    ]
+   ],
+   "description": "Torso wiring harness (lumped)",
+   "process": "assembled",
+   "qty_group": "harness"
+  },
+  {
+   "name": "controller_board",
+   "link": "base_link",
+   "category": "electronics",
+   "material": "purchased",
+   "mass_kg": 0.035,
+   "volume_cm3": 26.88,
+   "density": 1302.0833333333335,
+   "mass_source": "estimate: Teensy 4.1 (carrier) + 2x CAN FD transceivers",
+   "com_link_m": [
+    0.001,
+    4.736951571734001e-19,
+    0.039
+   ],
+   "inertia_com_kgm2": [
+    [
+     1.2238333333333334e-05,
+     5.440092820663268e-24,
+     0.0
+    ],
+    [
+     5.440092820663268e-24,
+     5.436666666666667e-06,
+     1.3263464400855205e-22
+    ],
+    [
+     0.0,
+     1.3263464400855205e-22,
+     1.7091666666666668e-05
+    ]
+   ],
+   "description": "Real-time controller carrier: Teensy 4.1 + 2x TJA1051T/3",
+   "process": "custom PCB",
+   "qty_group": "controller_board"
+  },
+  {
+   "name": "imu_bracket",
+   "link": "base_link",
+   "category": "structure",
+   "material": "PETG (printed, eff.)",
+   "mass_kg": 0.00196992,
+   "volume_cm3": 3.456,
+   "density": 570.0,
+   "mass_source": "PETG (printed, eff.) @ 570 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -0.034,
+    4.934324553889584e-20,
+    0.03699999999999999
+   ],
+   "inertia_com_kgm2": [
+    [
+     1.0046592000000107e-07,
+     -1.822542117224703e-26,
+     5.3085386753082275e-22
+    ],
+    [
+     -1.822542117224703e-26,
+     1.0046592000000107e-07,
+     -9.208846663188003e-40
+    ],
+    [
+     5.3085386753082275e-22,
+     -9.208846663188003e-40,
+     1.8911232e-07
+    ]
+   ],
+   "description": "IMU mounting bracket (vibration-isolating pads)",
+   "process": "FDM PETG",
+   "qty_group": "imu_bracket"
+  },
+  {
+   "name": "imu_board",
+   "link": "base_link",
+   "category": "electronics",
+   "material": "purchased",
+   "mass_kg": 0.003,
+   "volume_cm3": 0.7999999999999998,
+   "density": 3750.000000000001,
+   "mass_source": "estimate (Grove BMI088 20x20 mm)",
+   "com_link_m": [
+    -0.034,
+    1.7541523789077478e-19,
+    0.041
+   ],
+   "inertia_com_kgm2": [
+    [
+     1.0100000000000149e-07,
+     -1.4328538355812278e-23,
+     0.0
+    ],
+    [
+     -1.4328538355812278e-23,
+     1.0100000000000061e-07,
+     1.747935129969847e-23
+    ],
+    [
+     0.0,
+     1.747935129969847e-23,
+     2.0000000000000023e-07
+    ]
+   ],
+   "description": "Bosch BMI088 IMU breakout",
+   "process": "purchased",
+   "qty_group": "imu_bmi088"
+  },
+  {
+   "name": "sbc_raspberry_pi5",
+   "link": "base_link",
+   "category": "electronics",
+   "material": "purchased",
+   "mass_kg": 0.065,
+   "volume_cm3": 95.2,
+   "density": 682.7731092436974,
+   "mass_source": "estimate: Pi 5 board + Active Cooler",
+   "com_link_m": [
+    -0.024999999999999998,
+    4.591658519323671e-19,
+    0.059
+   ],
+   "inertia_com_kgm2": [
+    [
+     4.130208333333338e-05,
+     3.76342094742701e-22,
+     2.034822431932978e-20
+    ],
+    [
+     3.76342094742701e-22,
+     1.9153333333333427e-05,
+     -1.9871312811845545e-22
+    ],
+    [
+     2.034822431932978e-20,
+     -1.9871312811845545e-22,
+     5.6122083333333366e-05
+    ]
+   ],
+   "description": "Raspberry Pi 5 8 GB + Active Cooler (policy inference)",
+   "process": "purchased",
+   "qty_group": "sbc_rpi5"
+  },
+  {
+   "name": "front_sensor_panel",
+   "link": "base_link",
+   "category": "cosmetic",
+   "material": "PETG (printed, eff.)",
+   "mass_kg": 0.0024624,
+   "volume_cm3": 4.32,
+   "density": 570.0,
+   "mass_source": "PETG (printed, eff.) @ 570 kg/m^3 x CAD volume",
+   "com_link_m": [
+    0.0455,
+    5.000115547941446e-19,
+    0.0275
+   ],
+   "inertia_com_kgm2": [
+    [
+     6.256548e-07,
+     1.3972822898722377e-23,
+     0.0
+    ],
+    [
+     1.3972822898722377e-23,
+     4.1737680000000003e-07,
+     1.192347554024309e-23
+    ],
+    [
+     0.0,
+     1.192347554024309e-23,
+     2.1197160000000002e-07
+    ]
+   ],
+   "description": "Front sensor/status panel (camera, status LED)",
+   "process": "FDM PETG",
+   "qty_group": "front_sensor_panel"
+  },
+  {
+   "name": "front_camera",
+   "link": "base_link",
+   "category": "electronics",
+   "material": "purchased",
+   "mass_kg": 0.004,
+   "volume_cm3": 2.9999999999999996,
+   "density": 1333.3333333333335,
+   "mass_source": "Raspberry Pi Camera Module 3 (~4 g)",
+   "com_link_m": [
+    0.0495,
+    -2.9605947323337515e-20,
+    0.038000000000000006
+   ],
+   "inertia_com_kgm2": [
+    [
+     4.0033333333333214e-07,
+     -3.87310924073366e-23,
+     2.4835268656412765e-21
+    ],
+    [
+     -3.87310924073366e-23,
+     2.0033333333333088e-07,
+     -3.8805107275644945e-23
+    ],
+    [
+     2.4835268656412765e-21,
+     -3.8805107275644945e-23,
+     2.1666666666666795e-07
+    ]
+   ],
+   "description": "Optional camera module",
+   "process": "purchased",
+   "qty_group": "camera"
+  },
+  {
+   "name": "estop_bracket",
+   "link": "base_link",
+   "category": "structure",
+   "material": "PETG (printed, eff.)",
+   "mass_kg": 0.0032832,
+   "volume_cm3": 5.76,
+   "density": 570.0,
+   "mass_source": "PETG (printed, eff.) @ 570 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -0.0945,
+    -4.934324553889585e-19,
+    0.056
+   ],
+   "inertia_com_kgm2": [
+    [
+     6.347520000000001e-07,
+     -3.47905571018714e-23,
+     0.0
+    ],
+    [
+     -3.47905571018714e-23,
+     2.8700640000000004e-07,
+     8.294591680169091e-24
+    ],
+    [
+     0.0,
+     8.294591680169091e-24,
+     3.6142560000000005e-07
+    ]
+   ],
+   "description": "E-stop mounting bracket",
+   "process": "FDM PETG",
+   "qty_group": "estop_bracket"
+  },
+  {
+   "name": "estop_button",
+   "link": "base_link",
+   "category": "electronics",
+   "material": "purchased",
+   "mass_kg": 0.06,
+   "volume_cm3": 18.723892215395164,
+   "density": 3204.4619414475574,
+   "mass_source": "estimate (22 mm mushroom head + NC block)",
+   "com_link_m": [
+    -0.10871140939597317,
+    -3.0004255801604067e-19,
+    0.05800000000000001
+   ],
+   "inertia_com_kgm2": [
+    [
+     9.9873825503356e-06,
+     -1.8057491310302127e-22,
+     -4.7750203929060067e-20
+    ],
+    [
+     -1.8057491310302127e-22,
+     6.817955947930139e-06,
+     -1.8195735745869948e-22
+    ],
+    [
+     -4.7750203929060067e-20,
+     -1.8195735745869948e-22,
+     6.8179559479303295e-06
+    ]
+   ],
+   "description": "Emergency stop, 40 mm mushroom, latching, NC",
+   "process": "purchased",
+   "qty_group": "estop"
+  },
+  {
+   "name": "left_chassis_cable_guide_0",
+   "link": "base_link",
+   "category": "cable",
+   "material": "PETG (printed, eff.)",
+   "mass_kg": 0.00022799999999999996,
+   "volume_cm3": 0.3999999999999999,
+   "density": 570.0,
+   "mass_source": "PETG (printed, eff.) @ 570 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -0.030000000000000006,
+    0.023000000000000003,
+    -0.019
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.2040000000000445e-09,
+     -3.317836672067642e-23,
+     0.0
+    ],
+    [
+     -3.317836672067642e-23,
+     3.800000000000012e-09,
+     -1.658918336033821e-23
+    ],
+    [
+     0.0,
+     -1.658918336033821e-23,
+     2.203999999999978e-09
+    ]
+   ],
+   "description": "Snap-in cable guide",
+   "process": "FDM PETG",
+   "qty_group": "cable_guide_chassis"
+  },
+  {
+   "name": "left_chassis_cable_guide_1",
+   "link": "base_link",
+   "category": "cable",
+   "material": "PETG (printed, eff.)",
+   "mass_kg": 0.00022799999999999996,
+   "volume_cm3": 0.3999999999999999,
+   "density": 570.0,
+   "mass_source": "PETG (printed, eff.) @ 570 kg/m^3 x CAD volume",
+   "com_link_m": [
+    0.030000000000000006,
+    0.023000000000000003,
+    -0.019
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.2040000000000445e-09,
+     3.317836672067642e-23,
+     0.0
+    ],
+    [
+     3.317836672067642e-23,
+     3.800000000000012e-09,
+     -1.658918336033821e-23
+    ],
+    [
+     0.0,
+     -1.658918336033821e-23,
+     2.203999999999978e-09
+    ]
+   ],
+   "description": "Snap-in cable guide",
+   "process": "FDM PETG",
+   "qty_group": "cable_guide_chassis"
+  },
+  {
+   "name": "right_chassis_cable_guide_0",
+   "link": "base_link",
+   "category": "cable",
+   "material": "PETG (printed, eff.)",
+   "mass_kg": 0.00022799999999999996,
+   "volume_cm3": 0.3999999999999999,
+   "density": 570.0,
+   "mass_source": "PETG (printed, eff.) @ 570 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -0.030000000000000006,
+    -0.023000000000000003,
+    -0.019
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.2040000000000114e-09,
+     3.317836672067642e-23,
+     0.0
+    ],
+    [
+     3.317836672067642e-23,
+     3.800000000000012e-09,
+     1.658918336033821e-23
+    ],
+    [
+     0.0,
+     1.658918336033821e-23,
+     2.203999999999978e-09
+    ]
+   ],
+   "description": "Snap-in cable guide",
+   "process": "FDM PETG",
+   "qty_group": "cable_guide_chassis"
+  },
+  {
+   "name": "right_chassis_cable_guide_1",
+   "link": "base_link",
+   "category": "cable",
+   "material": "PETG (printed, eff.)",
+   "mass_kg": 0.00022799999999999996,
+   "volume_cm3": 0.3999999999999999,
+   "density": 570.0,
+   "mass_source": "PETG (printed, eff.) @ 570 kg/m^3 x CAD volume",
+   "com_link_m": [
+    0.030000000000000006,
+    -0.023000000000000003,
+    -0.019
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.2040000000000114e-09,
+     -3.317836672067642e-23,
+     0.0
+    ],
+    [
+     -3.317836672067642e-23,
+     3.800000000000012e-09,
+     1.658918336033821e-23
+    ],
+    [
+     0.0,
+     1.658918336033821e-23,
+     2.203999999999978e-09
+    ]
+   ],
+   "description": "Snap-in cable guide",
+   "process": "FDM PETG",
+   "qty_group": "cable_guide_chassis"
+  },
+  {
+   "name": "left_hip_bracket",
+   "link": "left_hip_link",
+   "category": "structure",
+   "material": "Al6061-T6",
+   "mass_kg": 0.09854983572101057,
+   "volume_cm3": 36.49993915592984,
+   "density": 2700.0,
+   "mass_source": "Al6061-T6 @ 2700 kg/m^3 x CAD volume",
+   "com_link_m": [
+    0.032954126238006025,
+    -0.010143735210884956,
+    -4.002406301231957e-18
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.316752900326277e-05,
+     1.0969610746529417e-05,
+     -7.39240033257851e-21
+    ],
+    [
+     1.0969610746529417e-05,
+     0.00010400651844238221,
+     7.180800516171683e-21
+    ],
+    [
+     -7.39240033257851e-21,
+     7.180800516171683e-21,
+     0.0001052207281497806
+    ]
+   ],
+   "description": "Hip bracket: roll output flange -> hip-pitch stator + front roll stub",
+   "process": "CNC 6061-T6 (3 plates, bolted or welded)",
+   "qty_group": "hip_bracket"
+  },
+  {
+   "name": "left_hip_roll_stub_axle",
+   "link": "left_hip_link",
+   "category": "bearing",
+   "material": "Steel (axle)",
+   "mass_kg": 0.011541583090758183,
+   "volume_cm3": 1.4702653618800232,
+   "density": 7850.0,
+   "mass_source": "Steel (axle) @ 7850 kg/m^3 x CAD volume",
+   "com_link_m": [
+    0.08650000000000001,
+    -7.105427357601002e-18,
+    -1.082536370215123e-18
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.0774849563366287e-07,
+     -7.310882210731507e-21,
+     1.3386625141720388e-23
+    ],
+    [
+     -7.310882210731507e-21,
+     2.6641820967833955e-07,
+     2.3203483578981937e-23
+    ],
+    [
+     1.3386625141720388e-23,
+     2.3203483578981937e-23,
+     2.664182096783578e-07
+    ]
+   ],
+   "description": "\u00d812 front roll stub axle (h6) into 6801",
+   "process": "turned 20MnCr5 / EN8",
+   "qty_group": "hip_roll_stub_axle"
+  },
+  {
+   "name": "left_hip_pitch_actuator",
+   "link": "left_hip_link",
+   "category": "actuator",
+   "material": "purchased",
+   "mass_kg": 0.3,
+   "volume_cm3": 112.46518928202546,
+   "density": 2667.492065013106,
+   "mass_source": "Damiao handbook 2025 p.8: ~300 g",
+   "com_link_m": [
+    0.043000000000000003,
+    0.0050821171857983035,
+    -1.8761607227832453e-18
+   ],
+   "inertia_com_kgm2": [
+    [
+     0.00010869770949167597,
+     -1.023623030457993e-21,
+     2.3534050783311312e-21
+    ],
+    [
+     -1.023623030457993e-21,
+     0.00011907683368765035,
+     -7.848460310482888e-21
+    ],
+    [
+     2.3534050783311312e-21,
+     -7.848460310482888e-21,
+     0.00010869770949167723
+    ]
+   ],
+   "description": "Damiao DM-J4310-2EC V1.1 (24 V) - hip pitch",
+   "process": "purchased",
+   "qty_group": "actuator_dm_j4310"
+  },
+  {
+   "name": "left_roll_out_m3_0",
+   "link": "left_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.0075000000000000075,
+    0.016,
+    3.9876192149600754e-19
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781249999999741e-09,
+     4.083322076119117e-22,
+     9.969048037400216e-25
+    ],
+    [
+     4.083322076119117e-22,
+     2.6406250000004585e-09,
+     1.9938096074800374e-24
+    ],
+    [
+     9.969048037400216e-25,
+     1.9938096074800374e-24,
+     2.640625000001071e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_roll_out_m3_1",
+   "link": "left_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.0075,
+    0.007999999999999993,
+    0.01385640646055102
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781250000000557e-09,
+     8.166644152238232e-22,
+     0.0
+    ],
+    [
+     8.166644152238232e-22,
+     2.640625000000254e-09,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     2.6406250000010706e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_roll_out_m3_2",
+   "link": "left_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.0075,
+    -0.008,
+    0.01385640646055102
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781250000000149e-09,
+     2.041661038059558e-22,
+     0.0
+    ],
+    [
+     2.041661038059558e-22,
+     2.640625000000254e-09,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     2.6406249999998456e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_roll_out_m3_3",
+   "link": "left_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.0075,
+    -0.016,
+    1.894119127106035e-18
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781250000000149e-09,
+     2.041661038059558e-22,
+     1.3458214850490366e-24
+    ],
+    [
+     2.041661038059558e-22,
+     2.6406249999998456e-09,
+     -1.694738166358043e-24
+    ],
+    [
+     1.3458214850490366e-24,
+     -1.694738166358043e-24,
+     2.640625000000254e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_roll_out_m3_4",
+   "link": "left_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.0075,
+    -0.008000000000000007,
+    -0.013856406460551016
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781250000000557e-09,
+     2.041661038059558e-22,
+     0.0
+    ],
+    [
+     2.041661038059558e-22,
+     2.640625000000254e-09,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     2.640625000000254e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_roll_out_m3_5",
+   "link": "left_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.007499999999999993,
+    0.007999999999999993,
+    -0.013856406460551019
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781250000001374e-09,
+     4.083322076119117e-22,
+     1.0208305190297793e-22
+    ],
+    [
+     4.083322076119117e-22,
+     2.640624999999846e-09,
+     1.0208305190297793e-22
+    ],
+    [
+     1.0208305190297793e-22,
+     1.0208305190297793e-22,
+     2.640625000001071e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_hp_stator_m3_0",
+   "link": "left_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.05855634918610405,
+    -0.0245,
+    0.015556349186104048
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000002546e-09,
+     0.0,
+     5.104152595148896e-23
+    ],
+    [
+     0.0,
+     3.781249999999945e-09,
+     1.0208305190297793e-22
+    ],
+    [
+     5.104152595148896e-23,
+     1.0208305190297793e-22,
+     2.6406250000002546e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_hp_stator_m3_1",
+   "link": "left_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.027443650813895954,
+    -0.0245,
+    0.01555634918610405
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000002546e-09,
+     -5.104152595148896e-23,
+     -5.104152595148896e-23
+    ],
+    [
+     -5.104152595148896e-23,
+     3.781249999999945e-09,
+     0.0
+    ],
+    [
+     -5.104152595148896e-23,
+     0.0,
+     2.6406250000002546e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_hp_stator_m3_2",
+   "link": "left_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.027443650813895954,
+    -0.0245,
+    -0.015556349186104044
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.64062500000005e-09,
+     0.0,
+     -5.104152595148895e-23
+    ],
+    [
+     0.0,
+     3.781250000000047e-09,
+     0.0
+    ],
+    [
+     -5.104152595148895e-23,
+     0.0,
+     2.64062500000005e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_hp_stator_m3_3",
+   "link": "left_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831845,
+   "density": 14030.187820773137,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.05855634918610404,
+    -0.0245,
+    -0.01555634918610405
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000002534e-09,
+     5.104152595148894e-23,
+     5.104152595148894e-23
+    ],
+    [
+     5.104152595148894e-23,
+     3.781250000000148e-09,
+     5.104152595148894e-23
+    ],
+    [
+     5.104152595148894e-23,
+     5.104152595148894e-23,
+     2.640625000000049e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_thigh_plate",
+   "link": "left_thigh_link",
+   "category": "structure",
+   "material": "Al6061-T6",
+   "mass_kg": 0.14064509912620285,
+   "volume_cm3": 52.090777454149205,
+   "density": 2700.0,
+   "mass_source": "Al6061-T6 @ 2700 kg/m^3 x CAD volume",
+   "com_link_m": [
+    9.34099449517352e-19,
+    0.003999999999999929,
+    -0.05321850404768809
+   ],
+   "inertia_com_kgm2": [
+    [
+     0.00023407089925442381,
+     -3.0683168006362486e-21,
+     4.274795255979785e-21
+    ],
+    [
+     -3.0683168006362486e-21,
+     0.0002604550770824065,
+     8.046627044677735e-19
+    ],
+    [
+     4.274795255979785e-21,
+     8.046627044677735e-19,
+     2.7884392218663566e-05
+    ]
+   ],
+   "description": "Upper-leg (thigh) plate 8 mm, 100 mm hip-knee",
+   "process": "CNC 6061-T6, anodised grey",
+   "qty_group": "thigh_plate"
+  },
+  {
+   "name": "left_knee_actuator",
+   "link": "left_thigh_link",
+   "category": "actuator",
+   "material": "purchased",
+   "mass_kg": 0.3,
+   "volume_cm3": 112.46518928202546,
+   "density": 2667.492065013106,
+   "mass_source": "Damiao handbook 2025 p.8: ~300 g",
+   "com_link_m": [
+    7.722751407006746e-19,
+    -0.022082117185798295,
+    -0.1
+   ],
+   "inertia_com_kgm2": [
+    [
+     0.00010869770949167549,
+     -7.479526616933547e-22,
+     -3.648089364697688e-21
+    ],
+    [
+     -7.479526616933547e-22,
+     0.00011907683368765097,
+     0.0
+    ],
+    [
+     -3.648089364697688e-21,
+     0.0,
+     0.00010869770949167709
+    ]
+   ],
+   "description": "Damiao DM-J4310-2EC V1.1 (24 V) - knee",
+   "process": "purchased",
+   "qty_group": "actuator_dm_j4310"
+  },
+  {
+   "name": "left_knee_joint_cover",
+   "link": "left_thigh_link",
+   "category": "cosmetic",
+   "material": "PETG (printed, eff.)",
+   "mass_kg": 0.00155254367347754,
+   "volume_cm3": 2.7237608306623504,
+   "density": 570.0,
+   "mass_source": "PETG (printed, eff.) @ 570 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -4.937885189744753e-19,
+    0.009500000000000014,
+    -0.1
+   ],
+   "inertia_com_kgm2": [
+    [
+     1.1333568816386372e-07,
+     -1.4734154661100805e-38,
+     1.1186556924819194e-23
+    ],
+    [
+     -1.4734154661100805e-38,
+     2.243425608175062e-07,
+     -2.123415470123291e-21
+    ],
+    [
+     1.1186556924819194e-23,
+     -2.123415470123291e-21,
+     1.1333568816385949e-07
+    ]
+   ],
+   "description": "Knee joint cover / status-LED window",
+   "process": "FDM PETG",
+   "qty_group": "knee_joint_cover"
+  },
+  {
+   "name": "left_thigh_cable_clip",
+   "link": "left_thigh_link",
+   "category": "cable",
+   "material": "PETG (printed, eff.)",
+   "mass_kg": 0.00023940000000000002,
+   "volume_cm3": 0.42,
+   "density": 570.0,
+   "mass_source": "PETG (printed, eff.) @ 570 kg/m^3 x CAD volume",
+   "com_link_m": [
+    0.0235,
+    0.004,
+    -0.057
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.7132e-09,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     2.97255e-09,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.69575e-09
+    ]
+   ],
+   "description": "Thigh cable clip (knee + wheel harness)",
+   "process": "FDM PETG",
+   "qty_group": "cable_clip_leg"
+  },
+  {
+   "name": "left_thigh_harness",
+   "link": "left_thigh_link",
+   "category": "cable",
+   "material": "purchased",
+   "mass_kg": 0.012,
+   "volume_cm3": 1.36,
+   "density": 8823.529411764704,
+   "mass_source": "estimate: 2x 20 AWG + CAN twisted pair",
+   "com_link_m": [
+    0.022999999999999996,
+    -0.0030000000000000144,
+    -0.0525
+   ],
+   "inertia_com_kgm2": [
+    [
+     7.24100000000001e-06,
+     -4.108776064480052e-21,
+     2.054388032240026e-21
+    ],
+    [
+     -4.108776064480052e-21,
+     7.240999999999994e-06,
+     8.217552128960104e-21
+    ],
+    [
+     2.054388032240026e-21,
+     8.217552128960104e-21,
+     3.2000000000010954e-08
+    ]
+   ],
+   "description": "Thigh harness segment",
+   "process": "assembled",
+   "qty_group": "harness"
+  },
+  {
+   "name": "left_hp_out_m3_0",
+   "link": "left_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.016,
+    0.009500000000000014,
+    -2.492262009350047e-19
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.640624999998621e-09,
+     2.0416610380595585e-22,
+     0.0
+    ],
+    [
+     2.0416610380595585e-22,
+     3.7812500000000475e-09,
+     -7.227559827115165e-25
+    ],
+    [
+     0.0,
+     -7.227559827115165e-25,
+     2.6406250000002546e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_hp_out_m3_1",
+   "link": "left_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.008000000000000002,
+    0.0095,
+    0.01385640646055102
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000018875e-09,
+     -1.020830519029779e-22,
+     2.5520762975744476e-23
+    ],
+    [
+     -1.020830519029779e-22,
+     3.781249999999945e-09,
+     0.0
+    ],
+    [
+     2.5520762975744476e-23,
+     0.0,
+     2.640625000000254e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_hp_out_m3_2",
+   "link": "left_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.007999999999999997,
+    0.009500000000000014,
+    0.013856406460551019
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000002546e-09,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     3.7812500000000475e-09,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     2.640624999998621e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_hp_out_m3_3",
+   "link": "left_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.016,
+    0.009500000000000014,
+    2.5919524897240492e-18
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.640624999998621e-09,
+     -2.0416610380595585e-22,
+     -5.66674773233455e-39
+    ],
+    [
+     -2.0416610380595585e-22,
+     3.7812500000000475e-09,
+     4.984524018700547e-25
+    ],
+    [
+     -5.66674773233455e-39,
+     4.984524018700547e-25,
+     2.6406250000002546e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_hp_out_m3_4",
+   "link": "left_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.008000000000000007,
+    0.009500000000000014,
+    -0.013856406460551014
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.640624999998621e-09,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     3.781249999999996e-09,
+     -2.0416610380595585e-22
+    ],
+    [
+     0.0,
+     -2.0416610380595585e-22,
+     2.640624999998621e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_hp_out_m3_5",
+   "link": "left_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.008000000000000002,
+    0.009499999999999986,
+    -0.013856406460551017
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000018875e-09,
+     -2.041661038059558e-22,
+     1.2760381487872238e-23
+    ],
+    [
+     -2.041661038059558e-22,
+     3.781250000000047e-09,
+     0.0
+    ],
+    [
+     1.2760381487872238e-23,
+     0.0,
+     2.6406250000018875e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_kn_stator_m3_0",
+   "link": "left_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.01555634918610405,
+    0.009500000000000014,
+    -0.08444365081389597
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406249999953544e-09,
+     4.083322076119117e-22,
+     -2.0416610380595585e-22
+    ],
+    [
+     4.083322076119117e-22,
+     3.781249999998924e-09,
+     -1.6333288304476468e-21
+    ],
+    [
+     -2.0416610380595585e-22,
+     -1.6333288304476468e-21,
+     2.640624999998621e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_kn_stator_m3_1",
+   "link": "left_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.015556349186104048,
+    0.009500000000000014,
+    -0.08444365081389597
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406249999953544e-09,
+     -4.083322076119117e-22,
+     2.0416610380595585e-22
+    ],
+    [
+     -4.083322076119117e-22,
+     3.781249999998924e-09,
+     -1.6333288304476468e-21
+    ],
+    [
+     2.0416610380595585e-22,
+     -1.6333288304476468e-21,
+     2.640624999998621e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_kn_stator_m3_2",
+   "link": "left_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.015556349186104048,
+    0.009499999999999986,
+    -0.11555634918610404
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.640625000005154e-09,
+     6.124983114178674e-22,
+     -4.083322076119116e-22
+    ],
+    [
+     6.124983114178674e-22,
+     3.78125000000219e-09,
+     3.266657660895293e-21
+    ],
+    [
+     -4.083322076119116e-22,
+     3.266657660895293e-21,
+     2.6406250000018875e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_kn_stator_m3_3",
+   "link": "left_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.015556349186104044,
+    0.009500000000000014,
+    -0.11555634918610407
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406249999953544e-09,
+     0.0,
+     -4.083322076119117e-22
+    ],
+    [
+     0.0,
+     3.781249999997291e-09,
+     -1.6333288304476468e-21
+    ],
+    [
+     -4.083322076119117e-22,
+     -1.6333288304476468e-21,
+     2.640624999998621e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_shin_plate",
+   "link": "left_shin_link",
+   "category": "structure",
+   "material": "Al6061-T6",
+   "mass_kg": 0.10430200183252596,
+   "volume_cm3": 38.63037104908369,
+   "density": 2700.0,
+   "mass_source": "Al6061-T6 @ 2700 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -8.68167097987847e-19,
+    -0.0035000000000000213,
+    -0.051227266931310085
+   ],
+   "inertia_com_kgm2": [
+    [
+     0.00016086296064747368,
+     -9.216307716997091e-22,
+     4.342805153872687e-21
+    ],
+    [
+     -9.216307716997091e-22,
+     0.00017589643382886016,
+     4.0233135223388677e-19
+    ],
+    [
+     4.342805153872687e-21,
+     4.0233135223388677e-19,
+     1.588527286301765e-05
+    ]
+   ],
+   "description": "Lower-leg (shin) plate 7 mm, 100 mm knee-wheel",
+   "process": "CNC 6061-T6, anodised cyan",
+   "qty_group": "shin_plate"
+  },
+  {
+   "name": "left_wheel_motor",
+   "link": "left_shin_link",
+   "category": "actuator",
+   "material": "purchased",
+   "mass_kg": 0.15,
+   "volume_cm3": 59.78461626860104,
+   "density": 2509.0066535859023,
+   "mass_source": "Damiao handbook 2025 p.6: ~150 g",
+   "com_link_m": [
+    -3.3193375176030173e-19,
+    0.018042321035425985,
+    -0.10000000000000003
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.576136351242018e-05,
+     1.5534185354609286e-22,
+     2.1124856885153743e-21
+    ],
+    [
+     1.5534185354609286e-22,
+     3.857360145973496e-05,
+     0.0
+    ],
+    [
+     2.1124856885153743e-21,
+     0.0,
+     3.5761363512421226e-05
+    ]
+   ],
+   "description": "Damiao DM-J3507-2EC (24 V) - wheel drive",
+   "process": "purchased",
+   "qty_group": "actuator_dm_j3507"
+  },
+  {
+   "name": "left_wheel_drive_housing",
+   "link": "left_shin_link",
+   "category": "cosmetic",
+   "material": "PETG (printed, eff.)",
+   "mass_kg": 0.00613278746508315,
+   "volume_cm3": 10.75927625453184,
+   "density": 570.0,
+   "mass_source": "PETG (printed, eff.) @ 570 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -4.2181578978335694e-19,
+    0.01694999999999999,
+    -0.10000000000000006
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.3493839967174986e-06,
+     -1.9194149959817823e-22,
+     -3.5810583842057663e-22
+    ],
+    [
+     -1.9194149959817823e-22,
+     3.6586370180444856e-06,
+     1.6987323760986328e-20
+    ],
+    [
+     -3.5810583842057663e-22,
+     1.6987323760986328e-20,
+     2.3493839967176536e-06
+    ]
+   ],
+   "description": "Wheel-drive gearbox housing / guard",
+   "process": "FDM PETG",
+   "qty_group": "wheel_drive_housing"
+  },
+  {
+   "name": "left_shin_cable_clip",
+   "link": "left_shin_link",
+   "category": "cable",
+   "material": "PETG (printed, eff.)",
+   "mass_kg": 0.00013680000000000002,
+   "volume_cm3": 0.24,
+   "density": 570.0,
+   "mass_source": "PETG (printed, eff.) @ 570 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -0.021999999999999995,
+    -0.009000000000000001,
+    -0.055
+   ],
+   "inertia_com_kgm2": [
+    [
+     1.3223999999994693e-09,
+     1.658918336033821e-23,
+     -6.635673344135284e-23
+    ],
+    [
+     1.658918336033821e-23,
+     1.5503999999994693e-09,
+     0.0
+    ],
+    [
+     -6.635673344135284e-23,
+     0.0,
+     5.928000000000333e-10
+    ]
+   ],
+   "description": "Shin cable clip",
+   "process": "FDM PETG",
+   "qty_group": "cable_clip_leg"
+  },
+  {
+   "name": "left_shin_harness",
+   "link": "left_shin_link",
+   "category": "cable",
+   "material": "purchased",
+   "mass_kg": 0.01,
+   "volume_cm3": 1.12,
+   "density": 8928.571428571428,
+   "mass_source": "estimate",
+   "com_link_m": [
+    -0.020999999999999998,
+    -0.009000000000000001,
+    -0.049999999999999975
+   ],
+   "inertia_com_kgm2": [
+    [
+     4.096666666666711e-06,
+     0.0,
+     -4.157690065247672e-21
+    ],
+    [
+     0.0,
+     4.096666666666711e-06,
+     8.315380130495344e-21
+    ],
+    [
+     -4.157690065247672e-21,
+     8.315380130495344e-21,
+     2.666666666666736e-08
+    ]
+   ],
+   "description": "Shin harness segment (wheel motor)",
+   "process": "assembled",
+   "qty_group": "harness"
+  },
+  {
+   "name": "left_kn_out_m3_0",
+   "link": "left_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.016,
+    -0.0085,
+    0.0
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000002546e-09,
+     0.0,
+     -2.0416610380595585e-22
+    ],
+    [
+     0.0,
+     3.781250000000558e-09,
+     0.0
+    ],
+    [
+     -2.0416610380595585e-22,
+     0.0,
+     2.6406250000000503e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_kn_out_m3_1",
+   "link": "left_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.008000000000000002,
+    -0.0085,
+    0.013856406460551
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.640624999998621e-09,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     3.781249999998924e-09,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     2.6406250000001525e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_kn_out_m3_2",
+   "link": "left_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.007999999999999997,
+    -0.0085,
+    0.013856406460551
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.640624999998621e-09,
+     7.656228892723344e-23,
+     1.0208305190297793e-22
+    ],
+    [
+     7.656228892723344e-23,
+     3.781249999998924e-09,
+     0.0
+    ],
+    [
+     1.0208305190297793e-22,
+     0.0,
+     2.640624999999948e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_kn_out_m3_3",
+   "link": "left_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.016,
+    -0.0085,
+    0.0
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000002546e-09,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     3.781250000000558e-09,
+     4.083322076119117e-22
+    ],
+    [
+     0.0,
+     4.083322076119117e-22,
+     2.6406250000002546e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_kn_out_m3_4",
+   "link": "left_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.008000000000000007,
+    -0.0085,
+    -0.013856406460551028
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406249999969877e-09,
+     0.0,
+     1.0208305190297793e-22
+    ],
+    [
+     0.0,
+     3.781249999997291e-09,
+     0.0
+    ],
+    [
+     1.0208305190297793e-22,
+     0.0,
+     2.6406250000001525e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_kn_out_m3_5",
+   "link": "left_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.008000000000000002,
+    -0.0085,
+    -0.013856406460551028
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406249999969877e-09,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     3.781249999997291e-09,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     2.6406250000001525e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_wm_stator_m3_0",
+   "link": "left_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831848,
+   "density": 14030.187820773132,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.012727922061357857,
+    -0.008499999999999997,
+    -0.08727207793864215
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000051524e-09,
+     5.104152595148892e-23,
+     0.0
+    ],
+    [
+     5.104152595148892e-23,
+     3.781249999997288e-09,
+     8.1666441522382275e-22
+    ],
+    [
+     0.0,
+     8.1666441522382275e-22,
+     2.6406249999998444e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_wm_stator_m3_1",
+   "link": "left_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831848,
+   "density": 14030.187820773132,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.012727922061357855,
+    -0.0085,
+    -0.08727207793864213
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000116854e-09,
+     0.0,
+     -4.0833220761191137e-22
+    ],
+    [
+     0.0,
+     3.781250000016888e-09,
+     1.6333288304476455e-21
+    ],
+    [
+     -4.0833220761191137e-22,
+     1.6333288304476455e-21,
+     2.6406249999998444e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_wm_stator_m3_2",
+   "link": "left_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831847,
+   "density": 14030.187820773135,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.01272792206135786,
+    -0.008499999999999997,
+    -0.11272792206135784
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000116863e-09,
+     0.0,
+     4.0833220761191147e-22
+    ],
+    [
+     0.0,
+     3.781250000003823e-09,
+     0.0
+    ],
+    [
+     4.0833220761191147e-22,
+     0.0,
+     2.640625000000049e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_wm_stator_m3_3",
+   "link": "left_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831847,
+   "density": 14030.187820773135,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.012727922061357852,
+    -0.008499999999999997,
+    -0.11272792206135784
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000116863e-09,
+     -5.1041525951488934e-23,
+     0.0
+    ],
+    [
+     -5.1041525951488934e-23,
+     3.781250000003823e-09,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     2.6406249999998448e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "left_wheel_hub",
+   "link": "left_wheel_link",
+   "category": "wheel",
+   "material": "Al6061-T6",
+   "mass_kg": 0.026472376654787966,
+   "volume_cm3": 9.804583946217765,
+   "density": 2700.0,
+   "mass_source": "Al6061-T6 @ 2700 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -3.8845411518376746e-20,
+    0.0060305799360183985,
+    -2.842170943040401e-17
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.252500668683463e-06,
+     -1.4790025847868756e-23,
+     1.3286711709034787e-22
+    ],
+    [
+     -1.4790025847868756e-23,
+     3.7233831407285216e-06,
+     -8.046627044677735e-20
+    ],
+    [
+     1.3286711709034787e-22,
+     -8.046627044677735e-20,
+     2.2525006686837452e-06
+    ]
+   ],
+   "description": "Wheel hub adapter (motor flange -> rim), M8 centre bolt",
+   "process": "CNC turned 6061-T6",
+   "qty_group": "wheel_hub"
+  },
+  {
+   "name": "left_wheel_rim",
+   "link": "left_wheel_link",
+   "category": "wheel",
+   "material": "Nylon PA12 rim",
+   "mass_kg": 0.02266955981140449,
+   "volume_cm3": 22.44510872416286,
+   "density": 1010.0,
+   "mass_source": "Nylon PA12 rim @ 1010 kg/m^3 x CAD volume",
+   "com_link_m": [
+    6.654476503851835e-13,
+    0.024100000000000194,
+    4.772942929776036e-12
+   ],
+   "inertia_com_kgm2": [
+    [
+     6.429794405149005e-06,
+     2.2964744066881344e-23,
+     -1.5652011425193785e-16
+    ],
+    [
+     2.2964744066881344e-23,
+     9.064121615350389e-06,
+     -8.428096771240235e-19
+    ],
+    [
+     -1.5652011425193785e-16,
+     -8.428096771240235e-19,
+     6.429794404068102e-06
+    ]
+   ],
+   "description": "Wheel rim \u00d850, 5-spoke",
+   "process": "MJF/SLS PA12 or FDM PA-CF",
+   "qty_group": "wheel_rim"
+  },
+  {
+   "name": "left_wheel_tyre",
+   "link": "left_wheel_link",
+   "category": "wheel",
+   "material": "TPU 95A tyre",
+   "mass_kg": 0.06156854310236828,
+   "volume_cm3": 51.30711925197356,
+   "density": 1200.0,
+   "mass_source": "TPU 95A tyre @ 1200 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -2.3675527999498085e-18,
+    0.024100000000000024,
+    0.0
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.20975400086998e-05,
+     5.635949045613941e-23,
+     9.029735181276014e-21
+    ],
+    [
+     5.635949045613941e-23,
+     5.6527193900747397e-05,
+     -8.583068847656251e-19
+    ],
+    [
+     9.029735181276014e-21,
+     -8.583068847656251e-19,
+     3.2097540008701446e-05
+    ]
+   ],
+   "description": "Tyre \u00d870 x 28, solid TPU 95A (or moulded rubber)",
+   "process": "FDM TPU 95A / cast PU",
+   "qty_group": "wheel_tyre"
+  },
+  {
+   "name": "left_wheel_hub_cap",
+   "link": "left_wheel_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.005,
+   "volume_cm3": 0.46181412007769973,
+   "density": 10826.86687699968,
+   "mass_source": "M8 flange nut ~5 g",
+   "com_link_m": [
+    -2.6324555681543245e-20,
+    0.017599999999999994,
+    0.0
+   ],
+   "inertia_com_kgm2": [
+    [
+     6.500000000000609e-08,
+     -1.7491746826848989e-38,
+     1.236822435851546e-23
+    ],
+    [
+     -1.7491746826848989e-38,
+     1.2249999999998977e-07,
+     -2.0166611069812777e-20
+    ],
+    [
+     1.236822435851546e-23,
+     -2.0166611069812777e-20,
+     6.499999999999602e-08
+    ]
+   ],
+   "description": "M8 nyloc flange nut (wheel retention)",
+   "process": "purchased",
+   "qty_group": "nut_m8"
+  },
+  {
+   "name": "right_hip_bracket",
+   "link": "right_hip_link",
+   "category": "structure",
+   "material": "Al6061-T6",
+   "mass_kg": 0.09854983572101057,
+   "volume_cm3": 36.49993915592984,
+   "density": 2700.0,
+   "mass_source": "Al6061-T6 @ 2700 kg/m^3 x CAD volume",
+   "com_link_m": [
+    0.032954126238006025,
+    0.01014373521088497,
+    -4.002406301231957e-18
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.316752900326279e-05,
+     -1.0969610746529432e-05,
+     -8.021043070443958e-21
+    ],
+    [
+     -1.0969610746529432e-05,
+     0.00010400651844238221,
+     -7.809443254037139e-21
+    ],
+    [
+     -8.021043070443958e-21,
+     -7.809443254037139e-21,
+     0.00010522072814978072
+    ]
+   ],
+   "description": "Hip bracket: roll output flange -> hip-pitch stator + front roll stub",
+   "process": "CNC 6061-T6 (3 plates, bolted or welded)",
+   "qty_group": "hip_bracket"
+  },
+  {
+   "name": "right_hip_roll_stub_axle",
+   "link": "right_hip_link",
+   "category": "bearing",
+   "material": "Steel (axle)",
+   "mass_kg": 0.011541583090758183,
+   "volume_cm3": 1.4702653618800232,
+   "density": 7850.0,
+   "mass_source": "Steel (axle) @ 7850 kg/m^3 x CAD volume",
+   "com_link_m": [
+    0.08650000000000001,
+    7.105427357601002e-18,
+    -1.082536370215123e-18
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.0774849563366287e-07,
+     7.310882210731507e-21,
+     1.3386625141720388e-23
+    ],
+    [
+     7.310882210731507e-21,
+     2.6641820967833955e-07,
+     -2.3203483578981937e-23
+    ],
+    [
+     1.3386625141720388e-23,
+     -2.3203483578981937e-23,
+     2.664182096783578e-07
+    ]
+   ],
+   "description": "\u00d812 front roll stub axle (h6) into 6801",
+   "process": "turned 20MnCr5 / EN8",
+   "qty_group": "hip_roll_stub_axle"
+  },
+  {
+   "name": "right_hip_pitch_actuator",
+   "link": "right_hip_link",
+   "category": "actuator",
+   "material": "purchased",
+   "mass_kg": 0.3,
+   "volume_cm3": 112.46518928202546,
+   "density": 2667.492065013106,
+   "mass_source": "Damiao handbook 2025 p.8: ~300 g",
+   "com_link_m": [
+    0.043000000000000003,
+    -0.0050821171857983035,
+    -1.8761607227832453e-18
+   ],
+   "inertia_com_kgm2": [
+    [
+     0.00010869770949167597,
+     1.023623030457993e-21,
+     2.3534050783311312e-21
+    ],
+    [
+     1.023623030457993e-21,
+     0.00011907683368765035,
+     7.848460310482888e-21
+    ],
+    [
+     2.3534050783311312e-21,
+     7.848460310482888e-21,
+     0.00010869770949167723
+    ]
+   ],
+   "description": "Damiao DM-J4310-2EC V1.1 (24 V) - hip pitch",
+   "process": "purchased",
+   "qty_group": "actuator_dm_j4310"
+  },
+  {
+   "name": "right_roll_out_m3_0",
+   "link": "right_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.0075000000000000075,
+    -0.016,
+    3.9876192149600754e-19
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781249999999741e-09,
+     -4.083322076119117e-22,
+     9.969048037400216e-25
+    ],
+    [
+     -4.083322076119117e-22,
+     2.6406250000004585e-09,
+     -1.9938096074800374e-24
+    ],
+    [
+     9.969048037400216e-25,
+     -1.9938096074800374e-24,
+     2.640625000001071e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_roll_out_m3_1",
+   "link": "right_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.0075,
+    -0.007999999999999993,
+    0.01385640646055102
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781250000000557e-09,
+     -8.166644152238232e-22,
+     0.0
+    ],
+    [
+     -8.166644152238232e-22,
+     2.640625000000254e-09,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     2.6406250000010706e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_roll_out_m3_2",
+   "link": "right_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831847,
+   "density": 14030.187820773135,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.0075,
+    0.007999999999999993,
+    0.01385640646055102
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.78124999999933e-09,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     2.640625000000049e-09,
+     -2.0416610380595573e-22
+    ],
+    [
+     0.0,
+     -2.0416610380595573e-22,
+     2.640624999999028e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_roll_out_m3_3",
+   "link": "right_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.0075,
+    0.016,
+    1.894119127106035e-18
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781250000000149e-09,
+     -2.041661038059558e-22,
+     1.3458214850490366e-24
+    ],
+    [
+     -2.041661038059558e-22,
+     2.6406249999998456e-09,
+     1.694738166358043e-24
+    ],
+    [
+     1.3458214850490366e-24,
+     1.694738166358043e-24,
+     2.640625000000254e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_roll_out_m3_4",
+   "link": "right_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.0075,
+    0.008000000000000007,
+    -0.013856406460551016
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781250000000557e-09,
+     -2.041661038059558e-22,
+     0.0
+    ],
+    [
+     -2.041661038059558e-22,
+     2.640625000000254e-09,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     2.640625000000254e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_roll_out_m3_5",
+   "link": "right_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.007499999999999993,
+    -0.007999999999999993,
+    -0.013856406460551019
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.781250000001374e-09,
+     -4.083322076119117e-22,
+     1.0208305190297793e-22
+    ],
+    [
+     -4.083322076119117e-22,
+     2.640624999999846e-09,
+     -1.0208305190297793e-22
+    ],
+    [
+     1.0208305190297793e-22,
+     -1.0208305190297793e-22,
+     2.640625000001071e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_hp_stator_m3_0",
+   "link": "right_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.05855634918610405,
+    0.0245,
+    0.015556349186104048
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000002546e-09,
+     0.0,
+     5.104152595148896e-23
+    ],
+    [
+     0.0,
+     3.781249999999945e-09,
+     -1.0208305190297793e-22
+    ],
+    [
+     5.104152595148896e-23,
+     -1.0208305190297793e-22,
+     2.6406250000002546e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_hp_stator_m3_1",
+   "link": "right_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.027443650813895954,
+    0.0245,
+    0.01555634918610405
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000002546e-09,
+     5.104152595148896e-23,
+     -5.104152595148896e-23
+    ],
+    [
+     5.104152595148896e-23,
+     3.781249999999945e-09,
+     0.0
+    ],
+    [
+     -5.104152595148896e-23,
+     0.0,
+     2.6406250000002546e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_hp_stator_m3_2",
+   "link": "right_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.027443650813895954,
+    0.0245,
+    -0.015556349186104044
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.64062500000005e-09,
+     0.0,
+     -5.104152595148895e-23
+    ],
+    [
+     0.0,
+     3.781250000000047e-09,
+     0.0
+    ],
+    [
+     -5.104152595148895e-23,
+     0.0,
+     2.64062500000005e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_hp_stator_m3_3",
+   "link": "right_hip_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831845,
+   "density": 14030.187820773137,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.05855634918610404,
+    0.0245,
+    -0.01555634918610405
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000002534e-09,
+     -5.104152595148894e-23,
+     5.104152595148894e-23
+    ],
+    [
+     -5.104152595148894e-23,
+     3.781250000000148e-09,
+     -5.104152595148894e-23
+    ],
+    [
+     5.104152595148894e-23,
+     -5.104152595148894e-23,
+     2.640625000000049e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_thigh_plate",
+   "link": "right_thigh_link",
+   "category": "structure",
+   "material": "Al6061-T6",
+   "mass_kg": 0.14064509912620285,
+   "volume_cm3": 52.090777454149205,
+   "density": 2700.0,
+   "mass_source": "Al6061-T6 @ 2700 kg/m^3 x CAD volume",
+   "com_link_m": [
+    9.34099449517352e-19,
+    -0.003999999999999929,
+    -0.05321850404768809
+   ],
+   "inertia_com_kgm2": [
+    [
+     0.00023407089925442381,
+     3.0683168006362486e-21,
+     4.274795255979785e-21
+    ],
+    [
+     3.0683168006362486e-21,
+     0.0002604550770824065,
+     -8.046627044677735e-19
+    ],
+    [
+     4.274795255979785e-21,
+     -8.046627044677735e-19,
+     2.7884392218663566e-05
+    ]
+   ],
+   "description": "Upper-leg (thigh) plate 8 mm, 100 mm hip-knee",
+   "process": "CNC 6061-T6, anodised grey",
+   "qty_group": "thigh_plate"
+  },
+  {
+   "name": "right_knee_actuator",
+   "link": "right_thigh_link",
+   "category": "actuator",
+   "material": "purchased",
+   "mass_kg": 0.3,
+   "volume_cm3": 112.46518928202546,
+   "density": 2667.492065013106,
+   "mass_source": "Damiao handbook 2025 p.8: ~300 g",
+   "com_link_m": [
+    7.665191516932044e-19,
+    0.022082117185798295,
+    -0.1
+   ],
+   "inertia_com_kgm2": [
+    [
+     0.00010869770949167549,
+     8.712172815040897e-22,
+     -3.45223429638809e-21
+    ],
+    [
+     8.712172815040897e-22,
+     0.00011907683368765097,
+     0.0
+    ],
+    [
+     -3.45223429638809e-21,
+     0.0,
+     0.00010869770949167709
+    ]
+   ],
+   "description": "Damiao DM-J4310-2EC V1.1 (24 V) - knee",
+   "process": "purchased",
+   "qty_group": "actuator_dm_j4310"
+  },
+  {
+   "name": "right_knee_joint_cover",
+   "link": "right_thigh_link",
+   "category": "cosmetic",
+   "material": "PETG (printed, eff.)",
+   "mass_kg": 0.00155254367347754,
+   "volume_cm3": 2.7237608306623504,
+   "density": 570.0,
+   "mass_source": "PETG (printed, eff.) @ 570 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -4.937885189744753e-19,
+    -0.009500000000000014,
+    -0.1
+   ],
+   "inertia_com_kgm2": [
+    [
+     1.1333568816386372e-07,
+     1.4734154661100805e-38,
+     1.1186556924819194e-23
+    ],
+    [
+     1.4734154661100805e-38,
+     2.243425608175062e-07,
+     2.123415470123291e-21
+    ],
+    [
+     1.1186556924819194e-23,
+     2.123415470123291e-21,
+     1.1333568816385949e-07
+    ]
+   ],
+   "description": "Knee joint cover / status-LED window",
+   "process": "FDM PETG",
+   "qty_group": "knee_joint_cover"
+  },
+  {
+   "name": "right_thigh_cable_clip",
+   "link": "right_thigh_link",
+   "category": "cable",
+   "material": "PETG (printed, eff.)",
+   "mass_kg": 0.00023940000000000002,
+   "volume_cm3": 0.42,
+   "density": 570.0,
+   "mass_source": "PETG (printed, eff.) @ 570 kg/m^3 x CAD volume",
+   "com_link_m": [
+    0.0235,
+    -0.004,
+    -0.057
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.7132e-09,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     2.97255e-09,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.69575e-09
+    ]
+   ],
+   "description": "Thigh cable clip (knee + wheel harness)",
+   "process": "FDM PETG",
+   "qty_group": "cable_clip_leg"
+  },
+  {
+   "name": "right_thigh_harness",
+   "link": "right_thigh_link",
+   "category": "cable",
+   "material": "purchased",
+   "mass_kg": 0.012,
+   "volume_cm3": 1.36,
+   "density": 8823.529411764704,
+   "mass_source": "estimate: 2x 20 AWG + CAN twisted pair",
+   "com_link_m": [
+    0.022999999999999996,
+    0.0030000000000000144,
+    -0.0525
+   ],
+   "inertia_com_kgm2": [
+    [
+     7.24100000000001e-06,
+     4.108776064480052e-21,
+     2.054388032240026e-21
+    ],
+    [
+     4.108776064480052e-21,
+     7.240999999999994e-06,
+     -8.217552128960104e-21
+    ],
+    [
+     2.054388032240026e-21,
+     -8.217552128960104e-21,
+     3.2000000000010954e-08
+    ]
+   ],
+   "description": "Thigh harness segment",
+   "process": "assembled",
+   "qty_group": "harness"
+  },
+  {
+   "name": "right_hp_out_m3_0",
+   "link": "right_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.016,
+    -0.009500000000000014,
+    -2.492262009350047e-19
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.640624999998621e-09,
+     -2.0416610380595585e-22,
+     0.0
+    ],
+    [
+     -2.0416610380595585e-22,
+     3.7812500000000475e-09,
+     7.227559827115165e-25
+    ],
+    [
+     0.0,
+     7.227559827115165e-25,
+     2.6406250000002546e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_hp_out_m3_1",
+   "link": "right_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.008000000000000002,
+    -0.0095,
+    0.01385640646055102
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000018875e-09,
+     1.020830519029779e-22,
+     2.5520762975744476e-23
+    ],
+    [
+     1.020830519029779e-22,
+     3.781249999999945e-09,
+     0.0
+    ],
+    [
+     2.5520762975744476e-23,
+     0.0,
+     2.640625000000254e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_hp_out_m3_2",
+   "link": "right_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831845,
+   "density": 14030.187820773137,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.007999999999999997,
+    -0.009500000000000014,
+    0.01385640646055102
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.64062499999862e-09,
+     1.0208305190297788e-22,
+     -2.552076297574447e-23
+    ],
+    [
+     1.0208305190297788e-22,
+     3.7812499999999946e-09,
+     -2.0416610380595576e-22
+    ],
+    [
+     -2.552076297574447e-23,
+     -2.0416610380595576e-22,
+     2.64062499999862e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_hp_out_m3_3",
+   "link": "right_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.016,
+    -0.009500000000000014,
+    2.5919524897240492e-18
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.640624999998621e-09,
+     2.0416610380595585e-22,
+     -5.66674773233455e-39
+    ],
+    [
+     2.0416610380595585e-22,
+     3.7812500000000475e-09,
+     -4.984524018700547e-25
+    ],
+    [
+     -5.66674773233455e-39,
+     -4.984524018700547e-25,
+     2.6406250000002546e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_hp_out_m3_4",
+   "link": "right_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.008000000000000007,
+    -0.009500000000000014,
+    -0.013856406460551014
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.640624999998621e-09,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     3.781249999999996e-09,
+     2.0416610380595585e-22
+    ],
+    [
+     0.0,
+     2.0416610380595585e-22,
+     2.640624999998621e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_hp_out_m3_5",
+   "link": "right_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.008000000000000002,
+    -0.009499999999999986,
+    -0.013856406460551017
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000018875e-09,
+     2.041661038059558e-22,
+     1.2760381487872238e-23
+    ],
+    [
+     2.041661038059558e-22,
+     3.781250000000047e-09,
+     0.0
+    ],
+    [
+     1.2760381487872238e-23,
+     0.0,
+     2.6406250000018875e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_kn_stator_m3_0",
+   "link": "right_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.01555634918610405,
+    -0.009500000000000014,
+    -0.08444365081389597
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406249999953544e-09,
+     -4.083322076119117e-22,
+     -2.0416610380595585e-22
+    ],
+    [
+     -4.083322076119117e-22,
+     3.781249999998924e-09,
+     1.6333288304476468e-21
+    ],
+    [
+     -2.0416610380595585e-22,
+     1.6333288304476468e-21,
+     2.640624999998621e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_kn_stator_m3_1",
+   "link": "right_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.015556349186104048,
+    -0.009500000000000014,
+    -0.08444365081389597
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406249999953544e-09,
+     4.083322076119117e-22,
+     2.0416610380595585e-22
+    ],
+    [
+     4.083322076119117e-22,
+     3.781249999998924e-09,
+     1.6333288304476468e-21
+    ],
+    [
+     2.0416610380595585e-22,
+     1.6333288304476468e-21,
+     2.640624999998621e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_kn_stator_m3_2",
+   "link": "right_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831844,
+   "density": 14030.18782077314,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.015556349186104048,
+    -0.009499999999999986,
+    -0.11555634918610404
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.640625000005154e-09,
+     -6.124983114178674e-22,
+     -4.083322076119116e-22
+    ],
+    [
+     -6.124983114178674e-22,
+     3.78125000000219e-09,
+     -3.266657660895293e-21
+    ],
+    [
+     -4.083322076119116e-22,
+     -3.266657660895293e-21,
+     2.6406250000018875e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_kn_stator_m3_3",
+   "link": "right_thigh_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.015556349186104044,
+    -0.009500000000000014,
+    -0.11555634918610407
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406249999953544e-09,
+     0.0,
+     -4.083322076119117e-22
+    ],
+    [
+     0.0,
+     3.781249999997291e-09,
+     1.6333288304476468e-21
+    ],
+    [
+     -4.083322076119117e-22,
+     1.6333288304476468e-21,
+     2.640624999998621e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_shin_plate",
+   "link": "right_shin_link",
+   "category": "structure",
+   "material": "Al6061-T6",
+   "mass_kg": 0.10430200183252596,
+   "volume_cm3": 38.63037104908369,
+   "density": 2700.0,
+   "mass_source": "Al6061-T6 @ 2700 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -8.68167097987847e-19,
+    0.0035000000000000213,
+    -0.051227266931310085
+   ],
+   "inertia_com_kgm2": [
+    [
+     0.00016086296064747368,
+     9.216307716997091e-22,
+     4.342805153872687e-21
+    ],
+    [
+     9.216307716997091e-22,
+     0.00017589643382886016,
+     -4.0233135223388677e-19
+    ],
+    [
+     4.342805153872687e-21,
+     -4.0233135223388677e-19,
+     1.588527286301765e-05
+    ]
+   ],
+   "description": "Lower-leg (shin) plate 7 mm, 100 mm knee-wheel",
+   "process": "CNC 6061-T6, anodised cyan",
+   "qty_group": "shin_plate"
+  },
+  {
+   "name": "right_wheel_motor",
+   "link": "right_shin_link",
+   "category": "actuator",
+   "material": "purchased",
+   "mass_kg": 0.15,
+   "volume_cm3": 59.78461626860104,
+   "density": 2509.0066535859023,
+   "mass_source": "Damiao handbook 2025 p.6: ~150 g",
+   "com_link_m": [
+    -3.800997250772249e-19,
+    -0.018042321035425985,
+    -0.10000000000000003
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.576136351242018e-05,
+     -2.271072263893652e-22,
+     2.111120239178784e-21
+    ],
+    [
+     -2.271072263893652e-22,
+     3.857360145973496e-05,
+     0.0
+    ],
+    [
+     2.111120239178784e-21,
+     0.0,
+     3.5761363512421226e-05
+    ]
+   ],
+   "description": "Damiao DM-J3507-2EC (24 V) - wheel drive",
+   "process": "purchased",
+   "qty_group": "actuator_dm_j3507"
+  },
+  {
+   "name": "right_wheel_drive_housing",
+   "link": "right_shin_link",
+   "category": "cosmetic",
+   "material": "PETG (printed, eff.)",
+   "mass_kg": 0.00613278746508315,
+   "volume_cm3": 10.75927625453184,
+   "density": 570.0,
+   "mass_source": "PETG (printed, eff.) @ 570 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -4.2181578978335694e-19,
+    -0.01694999999999999,
+    -0.10000000000000006
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.3493839967174986e-06,
+     1.9194149959817823e-22,
+     -3.5810583842057663e-22
+    ],
+    [
+     1.9194149959817823e-22,
+     3.6586370180444856e-06,
+     -1.6987323760986328e-20
+    ],
+    [
+     -3.5810583842057663e-22,
+     -1.6987323760986328e-20,
+     2.3493839967176536e-06
+    ]
+   ],
+   "description": "Wheel-drive gearbox housing / guard",
+   "process": "FDM PETG",
+   "qty_group": "wheel_drive_housing"
+  },
+  {
+   "name": "right_shin_cable_clip",
+   "link": "right_shin_link",
+   "category": "cable",
+   "material": "PETG (printed, eff.)",
+   "mass_kg": 0.00013680000000000002,
+   "volume_cm3": 0.24,
+   "density": 570.0,
+   "mass_source": "PETG (printed, eff.) @ 570 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -0.021999999999999995,
+    0.009000000000000001,
+    -0.055
+   ],
+   "inertia_com_kgm2": [
+    [
+     1.3223999999994693e-09,
+     -1.658918336033821e-23,
+     -6.635673344135284e-23
+    ],
+    [
+     -1.658918336033821e-23,
+     1.5503999999994693e-09,
+     0.0
+    ],
+    [
+     -6.635673344135284e-23,
+     0.0,
+     5.928000000000333e-10
+    ]
+   ],
+   "description": "Shin cable clip",
+   "process": "FDM PETG",
+   "qty_group": "cable_clip_leg"
+  },
+  {
+   "name": "right_shin_harness",
+   "link": "right_shin_link",
+   "category": "cable",
+   "material": "purchased",
+   "mass_kg": 0.01,
+   "volume_cm3": 1.12,
+   "density": 8928.571428571428,
+   "mass_source": "estimate",
+   "com_link_m": [
+    -0.020999999999999998,
+    0.009000000000000001,
+    -0.049999999999999975
+   ],
+   "inertia_com_kgm2": [
+    [
+     4.096666666666711e-06,
+     0.0,
+     -4.157690065247672e-21
+    ],
+    [
+     0.0,
+     4.096666666666711e-06,
+     -8.315380130495344e-21
+    ],
+    [
+     -4.157690065247672e-21,
+     -8.315380130495344e-21,
+     2.666666666666736e-08
+    ]
+   ],
+   "description": "Shin harness segment (wheel motor)",
+   "process": "assembled",
+   "qty_group": "harness"
+  },
+  {
+   "name": "right_kn_out_m3_0",
+   "link": "right_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.016,
+    0.0085,
+    0.0
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000002546e-09,
+     0.0,
+     -2.0416610380595585e-22
+    ],
+    [
+     0.0,
+     3.781250000000558e-09,
+     0.0
+    ],
+    [
+     -2.0416610380595585e-22,
+     0.0,
+     2.6406250000000503e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_kn_out_m3_1",
+   "link": "right_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.008000000000000002,
+    0.0085,
+    0.013856406460551
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.640624999998621e-09,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     3.781249999998924e-09,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     2.6406250000001525e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_kn_out_m3_2",
+   "link": "right_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.007999999999999997,
+    0.0085,
+    0.013856406460551
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.640624999998621e-09,
+     -7.656228892723344e-23,
+     1.0208305190297793e-22
+    ],
+    [
+     -7.656228892723344e-23,
+     3.781249999998924e-09,
+     0.0
+    ],
+    [
+     1.0208305190297793e-22,
+     0.0,
+     2.640624999999948e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_kn_out_m3_3",
+   "link": "right_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.016,
+    0.0085,
+    0.0
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000002546e-09,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     3.781250000000558e-09,
+     -4.083322076119117e-22
+    ],
+    [
+     0.0,
+     -4.083322076119117e-22,
+     2.6406250000002546e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_kn_out_m3_4",
+   "link": "right_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.008000000000000007,
+    0.0085,
+    -0.013856406460551028
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406249999969877e-09,
+     0.0,
+     1.0208305190297793e-22
+    ],
+    [
+     0.0,
+     3.781249999997291e-09,
+     0.0
+    ],
+    [
+     1.0208305190297793e-22,
+     0.0,
+     2.6406250000001525e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_kn_out_m3_5",
+   "link": "right_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831843,
+   "density": 14030.187820773142,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.008000000000000002,
+    0.0085,
+    -0.013856406460551028
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406249999969877e-09,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     3.781249999997291e-09,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     2.6406250000001525e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_wm_stator_m3_0",
+   "link": "right_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831848,
+   "density": 14030.187820773132,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.012727922061357857,
+    0.008499999999999997,
+    -0.08727207793864215
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000051524e-09,
+     -5.104152595148892e-23,
+     0.0
+    ],
+    [
+     -5.104152595148892e-23,
+     3.781249999997288e-09,
+     -8.1666441522382275e-22
+    ],
+    [
+     0.0,
+     -8.1666441522382275e-22,
+     2.6406249999998444e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_wm_stator_m3_1",
+   "link": "right_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831848,
+   "density": 14030.187820773132,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.012727922061357855,
+    0.0085,
+    -0.08727207793864213
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000116854e-09,
+     0.0,
+     -4.0833220761191137e-22
+    ],
+    [
+     0.0,
+     3.781250000016888e-09,
+     -1.6333288304476455e-21
+    ],
+    [
+     -4.0833220761191137e-22,
+     -1.6333288304476455e-21,
+     2.6406249999998444e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_wm_stator_m3_2",
+   "link": "right_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831847,
+   "density": 14030.187820773135,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    -0.01272792206135786,
+    0.008499999999999997,
+    -0.11272792206135784
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000116863e-09,
+     0.0,
+     4.0833220761191147e-22
+    ],
+    [
+     0.0,
+     3.781250000003823e-09,
+     0.0
+    ],
+    [
+     4.0833220761191147e-22,
+     0.0,
+     2.640625000000049e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_wm_stator_m3_3",
+   "link": "right_shin_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.001,
+   "volume_cm3": 0.07127488332831847,
+   "density": 14030.187820773135,
+   "mass_source": "ISO 4762 M3 SHCS, typical",
+   "com_link_m": [
+    0.012727922061357852,
+    0.008499999999999997,
+    -0.11272792206135784
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.6406250000116863e-09,
+     5.1041525951488934e-23,
+     0.0
+    ],
+    [
+     5.1041525951488934e-23,
+     3.781250000003823e-09,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     2.6406249999998448e-09
+    ]
+   ],
+   "description": "M3 socket head cap screw",
+   "process": "purchased",
+   "qty_group": "fastener_m3_shcs"
+  },
+  {
+   "name": "right_wheel_hub",
+   "link": "right_wheel_link",
+   "category": "wheel",
+   "material": "Al6061-T6",
+   "mass_kg": 0.026472376654787973,
+   "volume_cm3": 9.804583946217768,
+   "density": 2700.0,
+   "mass_source": "Al6061-T6 @ 2700 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -3.087686794896515e-20,
+    -0.00603057993601837,
+    2.842170943040401e-17
+   ],
+   "inertia_com_kgm2": [
+    [
+     2.2525006686842683e-06,
+     1.4938269067540183e-23,
+     1.356857612839071e-22
+    ],
+    [
+     1.4938269067540183e-23,
+     3.723383140729004e-06,
+     -8.046627044677735e-20
+    ],
+    [
+     1.356857612839071e-22,
+     -8.046627044677735e-20,
+     2.2525006686838257e-06
+    ]
+   ],
+   "description": "Wheel hub adapter (motor flange -> rim), M8 centre bolt",
+   "process": "CNC turned 6061-T6",
+   "qty_group": "wheel_hub"
+  },
+  {
+   "name": "right_wheel_rim",
+   "link": "right_wheel_link",
+   "category": "wheel",
+   "material": "Nylon PA12 rim",
+   "mass_kg": 0.02266955981140449,
+   "volume_cm3": 22.44510872416286,
+   "density": 1010.0,
+   "mass_source": "Nylon PA12 rim @ 1010 kg/m^3 x CAD volume",
+   "com_link_m": [
+    6.654476503851835e-13,
+    -0.024100000000000194,
+    4.772942929776036e-12
+   ],
+   "inertia_com_kgm2": [
+    [
+     6.429794405149005e-06,
+     -2.2964744066881344e-23,
+     -1.5652011425193785e-16
+    ],
+    [
+     -2.2964744066881344e-23,
+     9.064121615350389e-06,
+     8.428096771240235e-19
+    ],
+    [
+     -1.5652011425193785e-16,
+     8.428096771240235e-19,
+     6.429794404068102e-06
+    ]
+   ],
+   "description": "Wheel rim \u00d850, 5-spoke",
+   "process": "MJF/SLS PA12 or FDM PA-CF",
+   "qty_group": "wheel_rim"
+  },
+  {
+   "name": "right_wheel_tyre",
+   "link": "right_wheel_link",
+   "category": "wheel",
+   "material": "TPU 95A tyre",
+   "mass_kg": 0.06156854310236828,
+   "volume_cm3": 51.30711925197356,
+   "density": 1200.0,
+   "mass_source": "TPU 95A tyre @ 1200 kg/m^3 x CAD volume",
+   "com_link_m": [
+    -2.3675527999498085e-18,
+    -0.024100000000000024,
+    0.0
+   ],
+   "inertia_com_kgm2": [
+    [
+     3.20975400086998e-05,
+     -5.635949045613941e-23,
+     9.029735181276014e-21
+    ],
+    [
+     -5.635949045613941e-23,
+     5.6527193900747397e-05,
+     8.583068847656251e-19
+    ],
+    [
+     9.029735181276014e-21,
+     8.583068847656251e-19,
+     3.2097540008701446e-05
+    ]
+   ],
+   "description": "Tyre \u00d870 x 28, solid TPU 95A (or moulded rubber)",
+   "process": "FDM TPU 95A / cast PU",
+   "qty_group": "wheel_tyre"
+  },
+  {
+   "name": "right_wheel_hub_cap",
+   "link": "right_wheel_link",
+   "category": "fastener",
+   "material": "purchased",
+   "mass_kg": 0.005,
+   "volume_cm3": 0.46181412007769973,
+   "density": 10826.86687699968,
+   "mass_source": "M8 flange nut ~5 g",
+   "com_link_m": [
+    -2.6324555681543245e-20,
+    -0.017599999999999994,
+    0.0
+   ],
+   "inertia_com_kgm2": [
+    [
+     6.500000000000609e-08,
+     1.7491746826848989e-38,
+     1.236822435851546e-23
+    ],
+    [
+     1.7491746826848989e-38,
+     1.2249999999998977e-07,
+     2.0166611069812777e-20
+    ],
+    [
+     1.236822435851546e-23,
+     2.0166611069812777e-20,
+     6.499999999999602e-08
+    ]
+   ],
+   "description": "M8 nyloc flange nut (wheel retention)",
+   "process": "purchased",
+   "qty_group": "nut_m8"
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "base_link": [
+  {
+   "name": "chassis",
+   "type": "box",
+   "size": [
+    147.0,
+    42.0,
+    66.0
+   ],
+   "center": [
+    -21.5,
+    0.0,
+    -5.0
+   ]
+  },
+  {
+   "name": "battery",
+   "type": "box",
+   "size": [
+    110.0,
+    42.0,
+    60.0
+   ],
+   "center": [
+    -17.0,
+    0.0,
+    -68.0
+   ]
+  },
+  {
+   "name": "hoop",
+   "type": "cylinder",
+   "radius": 70.0,
+   "length": 36.0,
+   "axis": "y",
+   "center": [
+    -25.0,
+    0.0,
+    30.0
+   ]
+  },
+  {
+   "name": "sbc",
+   "type": "box",
+   "size": [
+    56,
+    85,
+    23
+   ],
+   "center": [
+    -25.0,
+    0.0,
+    57.5
+   ]
+  },
+  {
+   "name": "roll_act_l",
+   "type": "cylinder",
+   "radius": 28.5,
+   "length": 52.0,
+   "axis": "x",
+   "center": [
+    -69.0,
+    53.0,
+    0.0
+   ]
+  },
+  {
+   "name": "roll_act_r",
+   "type": "cylinder",
+   "radius": 28.5,
+   "length": 52.0,
+   "axis": "x",
+   "center": [
+    -69.0,
+    -53.0,
+    0.0
+   ]
+  }
+ ],
+ "left_hip_link": [
+  {
+   "name": "hip_pitch_act",
+   "type": "cylinder",
+   "radius": 28.5,
+   "length": 52.0,
+   "axis": "y",
+   "center": [
+    43.0,
+    3.0,
+    0.0
+   ]
+  }
+ ],
+ "left_thigh_link": [
+  {
+   "name": "thigh_plate",
+   "type": "box",
+   "size": [
+    46,
+    11.0,
+    100.0
+   ],
+   "center": [
+    0.0,
+    5.5,
+    -50.0
+   ]
+  },
+  {
+   "name": "knee_act",
+   "type": "cylinder",
+   "radius": 28.5,
+   "length": 46.0,
+   "axis": "y",
+   "center": [
+    0.0,
+    -23.0,
+    -100.0
+   ]
+  }
+ ],
+ "left_shin_link": [
+  {
+   "name": "shin_plate",
+   "type": "box",
+   "size": [
+    40,
+    10.0,
+    100.0
+   ],
+   "center": [
+    0.0,
+    -5.0,
+    -50.0
+   ]
+  },
+  {
+   "name": "wheel_motor",
+   "type": "cylinder",
+   "radius": 25.5,
+   "length": 37.9,
+   "axis": "y",
+   "center": [
+    0.0,
+    18.950000000000003,
+    -100.0
+   ]
+  }
+ ],
+ "left_wheel_link": [
+  {
+   "name": "wheel",
+   "type": "cylinder",
+   "radius": 35.0,
+   "length": 28.0,
+   "axis": "y",
+   "center": [
+    0.0,
+    24.099999999999994,
+    0.0
+   ]
+  }
+ ],
+ "right_hip_link": [
+  {
+   "name": "hip_pitch_act",
+   "type": "cylinder",
+   "radius": 28.5,
+   "length": 52.0,
+   "axis": "y",
+   "center": [
+    43.0,
+    -3.0,
+    0.0
+   ]
+  }
+ ],
+ "right_thigh_link": [
+  {
+   "name": "thigh_plate",
+   "type": "box",
+   "size": [
+    46,
+    11.0,
+    100.0
+   ],
+   "center": [
+    0.0,
+    -5.5,
+    -50.0
+   ]
+  },
+  {
+   "name": "knee_act",
+   "type": "cylinder",
+   "radius": 28.5,
+   "length": 46.0,
+   "axis": "y",
+   "center": [
+    0.0,
+    23.0,
+    -100.0
+   ]
+  }
+ ],
+ "right_shin_link": [
+  {
+   "name": "shin_plate",
+   "type": "box",
+   "size": [
+    40,
+    10.0,
+    100.0
+   ],
+   "center": [
+    0.0,
+    5.0,
+    -50.0
+   ]
+  },
+  {
+   "name": "wheel_motor",
+   "type": "cylinder",
+   "radius": 25.5,
+   "length": 37.9,
+   "axis": "y",
+   "center": [
+    0.0,
+    -18.950000000000003,
+    -100.0
+   ]
+  }
+ ],
+ "right_wheel_link": [
+  {
+   "name": "wheel",
+   "type": "cylinder",
+   "radius": 35.0,
+   "length": 28.0,
+   "axis": "y",
+   "center": [
+    0.0,
+    -24.099999999999994,
+    0.0
+   ]
+  }
+ ]
+}

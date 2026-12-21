@@ -1,0 +1,145 @@
+part,link,category,material,mass_g,volume_cm3,process,bom_group,description,mass_source
+chassis_side_plate_left,base_link,structure,Al6061-T6,67.38,24.96,CNC / laser-cut 6061-T6,chassis_side_plate,"Main chassis side plate, 3 mm, pocketed",Al6061-T6 @ 2700 kg/m^3 x CAD volume
+chassis_side_plate_right,base_link,structure,Al6061-T6,67.38,24.96,CNC / laser-cut 6061-T6,chassis_side_plate,"Main chassis side plate, 3 mm, pocketed",Al6061-T6 @ 2700 kg/m^3 x CAD volume
+chassis_floor_plate,base_link,structure,Al6061-T6,46.27,17.14,CNC / laser-cut 6061-T6,chassis_floor_plate,"Chassis floor / battery-box interface, 3 mm",Al6061-T6 @ 2700 kg/m^3 x CAD volume
+chassis_front_crossmember,base_link,structure,Al6061-T6,24.49,9.07,CNC 6061-T6,chassis_front_crossmember,Front crossmember 4 mm,Al6061-T6 @ 2700 kg/m^3 x CAD volume
+left_hip_roll_motor_mount,base_link,structure,Al6061-T6,58.54,21.68,CNC 6061-T6,hip_roll_motor_mount,"Hip-roll actuator stator mount (rear bulkhead), 6 mm",Al6061-T6 @ 2700 kg/m^3 x CAD volume
+left_hip_roll_front_bearing_support,base_link,structure,Al6061-T6,11.88,4.40,CNC 6061-T6,hip_roll_front_bearing_support,Front bearing support of hip-roll axis (6801 housing),Al6061-T6 @ 2700 kg/m^3 x CAD volume
+left_hip_roll_bearing_6801,base_link,bearing,purchased,6.00,1.17,purchased,bearing_6801_2rs,Deep-groove ball bearing 6801-2RS (12x21x5),6801-2RS 12x21x5 typical catalogue mass
+left_hip_roll_bearing_cap,base_link,cosmetic,"PETG (printed, eff.)",0.77,1.36,FDM PETG,hip_roll_bearing_cap,Roll-axis joint cover,"PETG (printed, eff.) @ 570 kg/m^3 x CAD volume"
+left_hip_roll_actuator,base_link,actuator,purchased,300.00,112.47,purchased,actuator_dm_j4310,Damiao DM-J4310-2EC V1.1 (24 V) - hip roll (stator side; rotor modelled as armature),Damiao handbook 2025 p.8: ~300 g
+left_roll_stator_m3_0,base_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_roll_stator_m3_1,base_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_roll_stator_m3_2,base_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_roll_stator_m3_3,base_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_hip_roll_motor_mount,base_link,structure,Al6061-T6,58.54,21.68,CNC 6061-T6,hip_roll_motor_mount,"Hip-roll actuator stator mount (rear bulkhead), 6 mm",Al6061-T6 @ 2700 kg/m^3 x CAD volume
+right_hip_roll_front_bearing_support,base_link,structure,Al6061-T6,11.88,4.40,CNC 6061-T6,hip_roll_front_bearing_support,Front bearing support of hip-roll axis (6801 housing),Al6061-T6 @ 2700 kg/m^3 x CAD volume
+right_hip_roll_bearing_6801,base_link,bearing,purchased,6.00,1.17,purchased,bearing_6801_2rs,Deep-groove ball bearing 6801-2RS (12x21x5),6801-2RS 12x21x5 typical catalogue mass
+right_hip_roll_bearing_cap,base_link,cosmetic,"PETG (printed, eff.)",0.77,1.36,FDM PETG,hip_roll_bearing_cap,Roll-axis joint cover,"PETG (printed, eff.) @ 570 kg/m^3 x CAD volume"
+right_hip_roll_actuator,base_link,actuator,purchased,300.00,112.47,purchased,actuator_dm_j4310,Damiao DM-J4310-2EC V1.1 (24 V) - hip roll (stator side; rotor modelled as armature),Damiao handbook 2025 p.8: ~300 g
+right_roll_stator_m3_0,base_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_roll_stator_m3_1,base_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_roll_stator_m3_2,base_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_roll_stator_m3_3,base_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+torso_hoop_shell,base_link,structure,"PETG-CF (printed, eff.)",109.54,187.24,"FDM PETG-CF, 3 perimeters, 25 % gyroid",torso_hoop_shell,Upper torso 'halo' hoop shell (Ø140/Ø112 x 36),"PETG-CF (printed, eff.) @ 585 kg/m^3 x CAD volume"
+electronics_plate_lower,base_link,structure,FR4/G10,37.74,20.40,CNC G10 3 mm,electronics_plate_lower,"Lower electronics mounting plate (MCU, CAN, IMU)",FR4/G10 @ 1850 kg/m^3 x CAD volume
+electronics_plate_upper,base_link,structure,FR4/G10,27.93,15.10,CNC G10 3 mm,electronics_plate_upper,Upper electronics mounting plate (SBC),FR4/G10 @ 1850 kg/m^3 x CAD volume
+tray_standoffs,base_link,structure,Al6061-T6,3.66,1.36,purchased,standoff_m3_12,4x M3 hex standoffs 12 mm,Al6061-T6 @ 2700 kg/m^3 x CAD volume
+battery_enclosure,base_link,structure,"PETG-CF (printed, eff.)",25.27,43.19,FDM PETG-CF,battery_enclosure,"Battery enclosure, 2 mm walls, open top to floor plate","PETG-CF (printed, eff.) @ 585 kg/m^3 x CAD volume"
+battery_cell_00,base_link,battery,purchased,46.00,17.28,purchased,cell_molicel_p28a,Molicel INR-18650-P28A Li-ion cell (6S1P pack),Molicel INR-18650-P28A datasheet: 46 g typ.
+battery_cell_01,base_link,battery,purchased,46.00,17.28,purchased,cell_molicel_p28a,Molicel INR-18650-P28A Li-ion cell (6S1P pack),Molicel INR-18650-P28A datasheet: 46 g typ.
+battery_cell_02,base_link,battery,purchased,46.00,17.28,purchased,cell_molicel_p28a,Molicel INR-18650-P28A Li-ion cell (6S1P pack),Molicel INR-18650-P28A datasheet: 46 g typ.
+battery_cell_10,base_link,battery,purchased,46.00,17.28,purchased,cell_molicel_p28a,Molicel INR-18650-P28A Li-ion cell (6S1P pack),Molicel INR-18650-P28A datasheet: 46 g typ.
+battery_cell_11,base_link,battery,purchased,46.00,17.28,purchased,cell_molicel_p28a,Molicel INR-18650-P28A Li-ion cell (6S1P pack),Molicel INR-18650-P28A datasheet: 46 g typ.
+battery_cell_12,base_link,battery,purchased,46.00,17.28,purchased,cell_molicel_p28a,Molicel INR-18650-P28A Li-ion cell (6S1P pack),Molicel INR-18650-P28A datasheet: 46 g typ.
+bms_6s,base_link,electronics,purchased,30.00,15.10,purchased,bms_6s_30a,6S 30 A Li-ion BMS (balance + protection),estimate (6S 30 A hardware BMS)
+power_distribution_board,base_link,electronics,purchased,45.00,20.48,custom PCB,pdb,"Power distribution board: fuses, INA228 monitor, XT30 outputs",estimate: 2-layer 2 oz PCB + 4 fuse holders + INA228
+anti_spark_switch,base_link,electronics,purchased,40.00,17.92,purchased,anti_spark_switch,Anti-spark main switch (E-stop interrupts its control loop),estimate
+dcdc_5v,base_link,electronics,purchased,12.00,6.25,purchased,dcdc_5v,24 V -> 5 V 5.5 A buck (SBC + logic),estimate (Pololu D36V50F5 class module)
+base_wiring_harness,base_link,electronics,purchased,60.00,3.60,assembled,harness,Torso wiring harness (lumped),estimate: 16/20/26 AWG silicone wire + XT30/GH connectors
+controller_board,base_link,electronics,purchased,35.00,26.88,custom PCB,controller_board,Real-time controller carrier: Teensy 4.1 + 2x TJA1051T/3,estimate: Teensy 4.1 (carrier) + 2x CAN FD transceivers
+imu_bracket,base_link,structure,"PETG (printed, eff.)",1.97,3.46,FDM PETG,imu_bracket,IMU mounting bracket (vibration-isolating pads),"PETG (printed, eff.) @ 570 kg/m^3 x CAD volume"
+imu_board,base_link,electronics,purchased,3.00,0.80,purchased,imu_bmi088,Bosch BMI088 IMU breakout,estimate (Grove BMI088 20x20 mm)
+sbc_raspberry_pi5,base_link,electronics,purchased,65.00,95.20,purchased,sbc_rpi5,Raspberry Pi 5 8 GB + Active Cooler (policy inference),estimate: Pi 5 board + Active Cooler
+front_sensor_panel,base_link,cosmetic,"PETG (printed, eff.)",2.46,4.32,FDM PETG,front_sensor_panel,"Front sensor/status panel (camera, status LED)","PETG (printed, eff.) @ 570 kg/m^3 x CAD volume"
+front_camera,base_link,electronics,purchased,4.00,3.00,purchased,camera,Optional camera module,Raspberry Pi Camera Module 3 (~4 g)
+estop_bracket,base_link,structure,"PETG (printed, eff.)",3.28,5.76,FDM PETG,estop_bracket,E-stop mounting bracket,"PETG (printed, eff.) @ 570 kg/m^3 x CAD volume"
+estop_button,base_link,electronics,purchased,60.00,18.72,purchased,estop,"Emergency stop, 40 mm mushroom, latching, NC",estimate (22 mm mushroom head + NC block)
+left_chassis_cable_guide_0,base_link,cable,"PETG (printed, eff.)",0.23,0.40,FDM PETG,cable_guide_chassis,Snap-in cable guide,"PETG (printed, eff.) @ 570 kg/m^3 x CAD volume"
+left_chassis_cable_guide_1,base_link,cable,"PETG (printed, eff.)",0.23,0.40,FDM PETG,cable_guide_chassis,Snap-in cable guide,"PETG (printed, eff.) @ 570 kg/m^3 x CAD volume"
+right_chassis_cable_guide_0,base_link,cable,"PETG (printed, eff.)",0.23,0.40,FDM PETG,cable_guide_chassis,Snap-in cable guide,"PETG (printed, eff.) @ 570 kg/m^3 x CAD volume"
+right_chassis_cable_guide_1,base_link,cable,"PETG (printed, eff.)",0.23,0.40,FDM PETG,cable_guide_chassis,Snap-in cable guide,"PETG (printed, eff.) @ 570 kg/m^3 x CAD volume"
+left_hip_bracket,left_hip_link,structure,Al6061-T6,98.55,36.50,"CNC 6061-T6 (3 plates, bolted or welded)",hip_bracket,Hip bracket: roll output flange -> hip-pitch stator + front roll stub,Al6061-T6 @ 2700 kg/m^3 x CAD volume
+left_hip_roll_stub_axle,left_hip_link,bearing,Steel (axle),11.54,1.47,turned 20MnCr5 / EN8,hip_roll_stub_axle,Ø12 front roll stub axle (h6) into 6801,Steel (axle) @ 7850 kg/m^3 x CAD volume
+left_hip_pitch_actuator,left_hip_link,actuator,purchased,300.00,112.47,purchased,actuator_dm_j4310,Damiao DM-J4310-2EC V1.1 (24 V) - hip pitch,Damiao handbook 2025 p.8: ~300 g
+left_roll_out_m3_0,left_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_roll_out_m3_1,left_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_roll_out_m3_2,left_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_roll_out_m3_3,left_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_roll_out_m3_4,left_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_roll_out_m3_5,left_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_hp_stator_m3_0,left_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_hp_stator_m3_1,left_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_hp_stator_m3_2,left_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_hp_stator_m3_3,left_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_thigh_plate,left_thigh_link,structure,Al6061-T6,140.65,52.09,"CNC 6061-T6, anodised grey",thigh_plate,"Upper-leg (thigh) plate 8 mm, 100 mm hip-knee",Al6061-T6 @ 2700 kg/m^3 x CAD volume
+left_knee_actuator,left_thigh_link,actuator,purchased,300.00,112.47,purchased,actuator_dm_j4310,Damiao DM-J4310-2EC V1.1 (24 V) - knee,Damiao handbook 2025 p.8: ~300 g
+left_knee_joint_cover,left_thigh_link,cosmetic,"PETG (printed, eff.)",1.55,2.72,FDM PETG,knee_joint_cover,Knee joint cover / status-LED window,"PETG (printed, eff.) @ 570 kg/m^3 x CAD volume"
+left_thigh_cable_clip,left_thigh_link,cable,"PETG (printed, eff.)",0.24,0.42,FDM PETG,cable_clip_leg,Thigh cable clip (knee + wheel harness),"PETG (printed, eff.) @ 570 kg/m^3 x CAD volume"
+left_thigh_harness,left_thigh_link,cable,purchased,12.00,1.36,assembled,harness,Thigh harness segment,estimate: 2x 20 AWG + CAN twisted pair
+left_hp_out_m3_0,left_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_hp_out_m3_1,left_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_hp_out_m3_2,left_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_hp_out_m3_3,left_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_hp_out_m3_4,left_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_hp_out_m3_5,left_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_kn_stator_m3_0,left_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_kn_stator_m3_1,left_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_kn_stator_m3_2,left_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_kn_stator_m3_3,left_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_shin_plate,left_shin_link,structure,Al6061-T6,104.30,38.63,"CNC 6061-T6, anodised cyan",shin_plate,"Lower-leg (shin) plate 7 mm, 100 mm knee-wheel",Al6061-T6 @ 2700 kg/m^3 x CAD volume
+left_wheel_motor,left_shin_link,actuator,purchased,150.00,59.78,purchased,actuator_dm_j3507,Damiao DM-J3507-2EC (24 V) - wheel drive,Damiao handbook 2025 p.6: ~150 g
+left_wheel_drive_housing,left_shin_link,cosmetic,"PETG (printed, eff.)",6.13,10.76,FDM PETG,wheel_drive_housing,Wheel-drive gearbox housing / guard,"PETG (printed, eff.) @ 570 kg/m^3 x CAD volume"
+left_shin_cable_clip,left_shin_link,cable,"PETG (printed, eff.)",0.14,0.24,FDM PETG,cable_clip_leg,Shin cable clip,"PETG (printed, eff.) @ 570 kg/m^3 x CAD volume"
+left_shin_harness,left_shin_link,cable,purchased,10.00,1.12,assembled,harness,Shin harness segment (wheel motor),estimate
+left_kn_out_m3_0,left_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_kn_out_m3_1,left_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_kn_out_m3_2,left_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_kn_out_m3_3,left_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_kn_out_m3_4,left_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_kn_out_m3_5,left_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_wm_stator_m3_0,left_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_wm_stator_m3_1,left_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_wm_stator_m3_2,left_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_wm_stator_m3_3,left_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+left_wheel_hub,left_wheel_link,wheel,Al6061-T6,26.47,9.80,CNC turned 6061-T6,wheel_hub,"Wheel hub adapter (motor flange -> rim), M8 centre bolt",Al6061-T6 @ 2700 kg/m^3 x CAD volume
+left_wheel_rim,left_wheel_link,wheel,Nylon PA12 rim,22.67,22.45,MJF/SLS PA12 or FDM PA-CF,wheel_rim,"Wheel rim Ø50, 5-spoke",Nylon PA12 rim @ 1010 kg/m^3 x CAD volume
+left_wheel_tyre,left_wheel_link,wheel,TPU 95A tyre,61.57,51.31,FDM TPU 95A / cast PU,wheel_tyre,"Tyre Ø70 x 28, solid TPU 95A (or moulded rubber)",TPU 95A tyre @ 1200 kg/m^3 x CAD volume
+left_wheel_hub_cap,left_wheel_link,fastener,purchased,5.00,0.46,purchased,nut_m8,M8 nyloc flange nut (wheel retention),M8 flange nut ~5 g
+right_hip_bracket,right_hip_link,structure,Al6061-T6,98.55,36.50,"CNC 6061-T6 (3 plates, bolted or welded)",hip_bracket,Hip bracket: roll output flange -> hip-pitch stator + front roll stub,Al6061-T6 @ 2700 kg/m^3 x CAD volume
+right_hip_roll_stub_axle,right_hip_link,bearing,Steel (axle),11.54,1.47,turned 20MnCr5 / EN8,hip_roll_stub_axle,Ø12 front roll stub axle (h6) into 6801,Steel (axle) @ 7850 kg/m^3 x CAD volume
+right_hip_pitch_actuator,right_hip_link,actuator,purchased,300.00,112.47,purchased,actuator_dm_j4310,Damiao DM-J4310-2EC V1.1 (24 V) - hip pitch,Damiao handbook 2025 p.8: ~300 g
+right_roll_out_m3_0,right_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_roll_out_m3_1,right_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_roll_out_m3_2,right_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_roll_out_m3_3,right_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_roll_out_m3_4,right_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_roll_out_m3_5,right_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_hp_stator_m3_0,right_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_hp_stator_m3_1,right_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_hp_stator_m3_2,right_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_hp_stator_m3_3,right_hip_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_thigh_plate,right_thigh_link,structure,Al6061-T6,140.65,52.09,"CNC 6061-T6, anodised grey",thigh_plate,"Upper-leg (thigh) plate 8 mm, 100 mm hip-knee",Al6061-T6 @ 2700 kg/m^3 x CAD volume
+right_knee_actuator,right_thigh_link,actuator,purchased,300.00,112.47,purchased,actuator_dm_j4310,Damiao DM-J4310-2EC V1.1 (24 V) - knee,Damiao handbook 2025 p.8: ~300 g
+right_knee_joint_cover,right_thigh_link,cosmetic,"PETG (printed, eff.)",1.55,2.72,FDM PETG,knee_joint_cover,Knee joint cover / status-LED window,"PETG (printed, eff.) @ 570 kg/m^3 x CAD volume"
+right_thigh_cable_clip,right_thigh_link,cable,"PETG (printed, eff.)",0.24,0.42,FDM PETG,cable_clip_leg,Thigh cable clip (knee + wheel harness),"PETG (printed, eff.) @ 570 kg/m^3 x CAD volume"
+right_thigh_harness,right_thigh_link,cable,purchased,12.00,1.36,assembled,harness,Thigh harness segment,estimate: 2x 20 AWG + CAN twisted pair
+right_hp_out_m3_0,right_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_hp_out_m3_1,right_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_hp_out_m3_2,right_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_hp_out_m3_3,right_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_hp_out_m3_4,right_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_hp_out_m3_5,right_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_kn_stator_m3_0,right_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_kn_stator_m3_1,right_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_kn_stator_m3_2,right_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_kn_stator_m3_3,right_thigh_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_shin_plate,right_shin_link,structure,Al6061-T6,104.30,38.63,"CNC 6061-T6, anodised cyan",shin_plate,"Lower-leg (shin) plate 7 mm, 100 mm knee-wheel",Al6061-T6 @ 2700 kg/m^3 x CAD volume
+right_wheel_motor,right_shin_link,actuator,purchased,150.00,59.78,purchased,actuator_dm_j3507,Damiao DM-J3507-2EC (24 V) - wheel drive,Damiao handbook 2025 p.6: ~150 g
+right_wheel_drive_housing,right_shin_link,cosmetic,"PETG (printed, eff.)",6.13,10.76,FDM PETG,wheel_drive_housing,Wheel-drive gearbox housing / guard,"PETG (printed, eff.) @ 570 kg/m^3 x CAD volume"
+right_shin_cable_clip,right_shin_link,cable,"PETG (printed, eff.)",0.14,0.24,FDM PETG,cable_clip_leg,Shin cable clip,"PETG (printed, eff.) @ 570 kg/m^3 x CAD volume"
+right_shin_harness,right_shin_link,cable,purchased,10.00,1.12,assembled,harness,Shin harness segment (wheel motor),estimate
+right_kn_out_m3_0,right_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_kn_out_m3_1,right_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_kn_out_m3_2,right_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_kn_out_m3_3,right_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_kn_out_m3_4,right_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_kn_out_m3_5,right_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_wm_stator_m3_0,right_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_wm_stator_m3_1,right_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_wm_stator_m3_2,right_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_wm_stator_m3_3,right_shin_link,fastener,purchased,1.00,0.07,purchased,fastener_m3_shcs,M3 socket head cap screw,"ISO 4762 M3 SHCS, typical"
+right_wheel_hub,right_wheel_link,wheel,Al6061-T6,26.47,9.80,CNC turned 6061-T6,wheel_hub,"Wheel hub adapter (motor flange -> rim), M8 centre bolt",Al6061-T6 @ 2700 kg/m^3 x CAD volume
+right_wheel_rim,right_wheel_link,wheel,Nylon PA12 rim,22.67,22.45,MJF/SLS PA12 or FDM PA-CF,wheel_rim,"Wheel rim Ø50, 5-spoke",Nylon PA12 rim @ 1010 kg/m^3 x CAD volume
+right_wheel_tyre,right_wheel_link,wheel,TPU 95A tyre,61.57,51.31,FDM TPU 95A / cast PU,wheel_tyre,"Tyre Ø70 x 28, solid TPU 95A (or moulded rubber)",TPU 95A tyre @ 1200 kg/m^3 x CAD volume
+right_wheel_hub_cap,right_wheel_link,fastener,purchased,5.00,0.46,purchased,nut_m8,M8 nyloc flange nut (wheel retention),M8 flange nut ~5 g

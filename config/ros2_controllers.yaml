@@ -1,0 +1,33 @@
+# controller_manager configuration for WB-8 (ROS 2 Jazzy / ros2_control)
+controller_manager:
+  ros__parameters:
+    update_rate: 500  # Hz - matches the 2x CAN-bus budget (engineering/electrical.md)
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+    leg_position_controller:
+      type: position_controllers/JointGroupPositionController
+    wheel_velocity_controller:
+      type: velocity_controllers/JointGroupVelocityController
+    imu_sensor_broadcaster:
+      type: imu_sensor_broadcaster/IMUSensorBroadcaster
+
+leg_position_controller:
+  ros__parameters:
+    joints:
+      - left_hip_roll_joint
+      - left_hip_pitch_joint
+      - left_knee_joint
+      - right_hip_roll_joint
+      - right_hip_pitch_joint
+      - right_knee_joint
+
+wheel_velocity_controller:
+  ros__parameters:
+    joints:
+      - left_wheel_joint
+      - right_wheel_joint
+
+imu_sensor_broadcaster:
+  ros__parameters:
+    sensor_name: imu_sensor
+    frame_id: imu_link
